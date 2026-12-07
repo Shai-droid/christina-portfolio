@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Christina Gaikwad Portfolio</title>
-<meta name="claude:search" content="A portfolio page for a B2B marketing intelligence specialist. It holds a sample market intelligence dashboard on AI and B2B marketing built only from public sources, with a ledger that shows each figure's source, sample size and confidence, plus a market estimation case study on India's electric two-wheeler market to FY31, with assumptions, low, base and high cases and a source ledger. Report-style layout with filter chips, a ledger table and a bar chart, in light and dark themes.">
+<meta name="claude:search" content="A multi-page portfolio for a B2B marketing intelligence specialist, with a side-panel menu. It holds a sample market intelligence dashboard on AI and B2B marketing built only from public sources, with a ledger that shows each figure's source, sample size and confidence, plus a market estimation case study on India's electric two-wheeler market to FY31, with assumptions, low, base and high cases and a source ledger. Report-style layout with filter chips, a ledger table and a bar chart, in light and dark themes.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:wght@400;500;600&display=swap">
@@ -42,7 +42,6 @@ h1,h2,h3{font-family:var(--display);font-stretch:118%;font-weight:700;line-heigh
 </style>
 </head>
 <body>
-
 <style>
 .top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
 .top .name{font-family:var(--display);font-stretch:118%;font-weight:700;font-size:17px}
@@ -56,28 +55,6 @@ h1,h2,h3{font-family:var(--display);font-stretch:118%;font-weight:700;line-heigh
 .facts{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 0;padding:0;list-style:none}
 .facts li{border:1px solid var(--line);background:var(--card);padding:6px 12px;border-radius:999px;font-size:14px}
 </style>
-<header class="wrap">
-  <div class="top">
-    <span class="name">Christina Gaikwad</span>
-    <nav aria-label="Sections">
-      <a href="#dashboard">Dashboard sample</a>
-      <a href="#estimation">Market estimation</a>
-      <a href="#method">How I work</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </div>
-  <div class="hero">
-    <p class="label">B2B marketing intelligence</p>
-    <h1>Intelligence that shows <mark>its working</mark>.</h1>
-    <p class="lede">A lead list tells you who showed up. I care about who was worth the trip. I turn market signals, account data and campaign results into reports that leaders use to decide where budget and attention go. Below are two sample projects, both built from public information only.</p>
-    <ul class="facts">
-      <li>Nearly five years across market research, ABM and customer marketing</li>
-      <li>Kolkata, India</li>
-      <li>Open to remote, hybrid and on-site roles</li>
-    </ul>
-  </div>
-</header>
-
 <style>
 .sec{padding-top:44px;padding-bottom:44px;border-top:1px solid var(--line)}
 .sec h2{font-size:clamp(1.6rem,3.4vw,2.3rem);max-width:24ch}
@@ -90,19 +67,6 @@ h1,h2,h3{font-family:var(--display);font-stretch:118%;font-weight:700;line-heigh
 .tile .src{font-family:var(--mono);font-size:12px;color:var(--muted)}
 @media (max-width:760px){.tiles{grid-template-columns:1fr}}
 </style>
-<main>
-<section class="sec wrap" id="dashboard">
-  <p class="sample-tag">SAMPLE PROJECT, BUILT FOR THIS PORTFOLIO FROM PUBLIC SOURCES. NOT EMPLOYER OR CLIENT WORK.</p>
-  <h2>B2B marketing and AI, December 2026 edition</h2>
-  <p class="intro">A one-page intelligence brief on how AI is changing marketing budgets, marketing skills and the way B2B buyers research vendors. Each figure was opened at its source or, where that was not possible, read through a named second report, in December 2026. The ledger below shows how far each one can be trusted.</p>
-
-  <div class="tiles">
-    <div class="tile"><span class="num">15.3%</span><p>of marketing budgets now goes to AI initiatives. Total marketing budgets sit at 7.8% of company revenue.</p><span class="src">S2 · Gartner, May 2026</span></div>
-    <div class="tile"><span class="num">51%</span><p>of B2B software buyers start research in an AI chatbot more often than in Google.</p><span class="src">S5 · G2, March 2026</span></div>
-    <div class="tile"><span class="num">68.2%</span><p>of marketers say they understand how to use AI in marketing, up from 47% a year earlier.</p><span class="src">S3 · HubSpot, 2026</span></div>
-  </div>
-</section>
-
 <style>
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
 .chip{font-family:var(--mono);font-size:13px;padding:6px 12px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;cursor:pointer}
@@ -126,62 +90,6 @@ table.ledger{border-collapse:collapse;width:100%;min-width:860px;font-size:14.5p
 .dots i.on{background:currentColor}
 .conf.high{color:var(--good)} .conf.med{color:var(--warn)} .conf.low{color:var(--low)}
 </style>
-<section class="sec wrap" id="ledger">
-  <p class="label">Verification ledger</p>
-  <h2>Seven signals, each traced to its source</h2>
-  <p class="intro">Confidence reflects the sample, who published it and whether I could open the original. It is not a view on whether the finding is right.</p>
-  <div style="height:18px"></div>
-  <div class="chips" role="group" aria-label="Filter signals by theme">
-    <button class="chip" type="button" data-f="all" aria-pressed="true">All</button>
-    <button class="chip" type="button" data-f="Budgets" aria-pressed="false">Budgets</button>
-    <button class="chip" type="button" data-f="Capability" aria-pressed="false">Capability</button>
-    <button class="chip" type="button" data-f="Buyers" aria-pressed="false">Buyers</button>
-  </div>
-  <p class="count" id="count" aria-live="polite">Showing 7 of 7</p>
-  <div class="tablewrap" tabindex="0" aria-label="Verification ledger table">
-    <table class="ledger">
-      <thead><tr><th>ID</th><th>Signal</th><th>Source</th><th>Sample</th><th>Confidence</th></tr></thead>
-      <tbody id="rows">
-        <tr data-t="Budgets"><td class="id">S1</td>
-          <td class="sig"><strong>Marketing budgets are flat at 7.8% of company revenue</strong>, against 7.7% in 2025.<span class="theme">Budgets</span><span class="cav">Large-company, Western sample. The Gartner page could not be retrieved in full, so the figure was matched against Marketing Dive's coverage.</span></td>
-          <td><span class="srcname"><a href="https://www.gartner.com/en/newsroom/press-releases/2026-05-11-gartner-2026-cmo-spend-survey-finds-cmos-allocate-15-point-3-percent-of-marketing-budgets-to-ai-but-only-30-percent-are-ready-to-scale-ai-capabilities">Gartner 2026 CMO Spend Survey</a></span><span class="date">11 May 2026</span> · <a href="https://www.marketingdive.com/news/ai-remains-a-top-priority-for-cmos-but-spending-lags/819806/">cross-check</a></td>
-          <td>401 CMOs and marketing leaders in North America, the UK and Europe, mostly at companies above $1B revenue. Fielded Jan to Mar 2026.</td>
-          <td><span class="conf high"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i></span>High</span></td></tr>
-        <tr data-t="Budgets"><td class="id">S2</td>
-          <td class="sig"><strong>CMOs put 15.3% of marketing budgets into AI</strong>, yet only 30% say their organizations are ready to scale it. 70% call becoming an AI leader a critical 2026 goal. Organizations rated AI-ready spend 21.3% of budget on AI and hold budgets of 8.9% of revenue.<span class="theme">Budgets</span><span class="cav">Same survey as S1, same caveats. Readiness is the respondent's own judgement.</span></td>
-          <td><span class="srcname"><a href="https://www.gartner.com/en/newsroom/press-releases/2026-05-11-gartner-2026-cmo-spend-survey-finds-cmos-allocate-15-point-3-percent-of-marketing-budgets-to-ai-but-only-30-percent-are-ready-to-scale-ai-capabilities">Gartner 2026 CMO Spend Survey</a></span><span class="date">11 May 2026</span> · <a href="https://www.marketingdive.com/news/ai-remains-a-top-priority-for-cmos-but-spending-lags/819806/">cross-check</a></td>
-          <td>As S1.</td>
-          <td><span class="conf high"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i></span>High</span></td></tr>
-        <tr data-t="Capability"><td class="id">S3</td>
-          <td class="sig"><strong>68.2% of marketers say they understand how to use AI</strong> (47% in 2025). <strong>67.5% say they know how to measure its impact</strong> (48% in 2025).<span class="theme">Capability</span><span class="cav">Self-reported, and "understand" is not the same as skilled. HubSpot sells marketing software. The page gives "over 1,500" marketers but no exact count or fieldwork dates. 2025 and 2026 are separate survey waves.</span></td>
-          <td><span class="srcname"><a href="https://blog.hubspot.com/marketing/inbound-marketing-data">HubSpot 2026 State of Marketing</a></span><span class="date">Page updated 04/10/26, as shown</span></td>
-          <td>Over 1,500 global B2B and B2C marketers.</td>
-          <td><span class="conf med"><span class="dots"><i class="on"></i><i class="on"></i><i></i></span>Medium</span></td></tr>
-        <tr data-t="Capability"><td class="id">S4</td>
-          <td class="sig"><strong>Nearly nine in ten respondents report regular AI use in at least one function.</strong> Marketing and sales is the function most often linked to revenue gains from AI.<span class="theme">Capability</span><span class="cav">Self-reported. Revenue gains are what respondents report, not measured results. The page does not give the share using gen AI in marketing and sales, so none is quoted here.</span></td>
-          <td><span class="srcname"><a href="https://www.mckinsey.com/capabilities/operations/our-insights/the-state-of-ai">McKinsey, The state of AI</a></span><span class="date">25 Aug 2026</span></td>
-          <td>1,719 participants from 97 nations. Fielded 4 May to 8 June 2026.</td>
-          <td><span class="conf high"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i></span>High</span></td></tr>
-        <tr data-t="Buyers"><td class="id">S5</td>
-          <td class="sig"><strong>51% of buyers start software research in an AI chatbot more often than in Google.</strong> 71% rely on chatbots somewhere in the research. 93% say chatbots have fundamentally changed how they research.<span class="theme">Buyers</span><span class="cav">Software purchases only, so it may not hold for other categories. The report states that AI is not replacing the buying process.</span></td>
-          <td><span class="srcname"><a href="https://learn.g2.com/g2-2026-ai-search-insight-report">G2 2026 AI Search Insight Report</a></span><span class="date">Fielded Mar 2026</span></td>
-          <td>1,076 B2B decision makers across North America, EMEA and APAC.</td>
-          <td><span class="conf med"><span class="dots"><i class="on"></i><i class="on"></i><i></i></span>Medium</span></td></tr>
-        <tr data-t="Buyers"><td class="id">S6</td>
-          <td class="sig"><strong>66% regularly use AI to research vendors and solutions</strong>, and another 29% do so occasionally. 69% use AI tools daily.<span class="theme">Buyers</span><span class="cav">US only. The page gives 84% in one place and 83% in another for AI use at work, so only the figures above are used. The base for the 66% looks like the 519 respondents who use AI at work; confirm before quoting it as a share of all buyers.</span></td>
-          <td><span class="srcname"><a href="https://www.semrush.com/blog/how-ai-shapes-b2b-buying/">Semrush, How AI shapes B2B buying</a></span><span class="date">8 Jul 2026</span></td>
-          <td>643 US B2B professionals surveyed Mar to Apr 2026. 622 valid responses, 519 of them AI users.</td>
-          <td><span class="conf med"><span class="dots"><i class="on"></i><i class="on"></i><i></i></span>Medium</span></td></tr>
-        <tr data-t="Buyers"><td class="id">S7</td>
-          <td class="sig"><strong>90% of buyers research before their first contact with a vendor.</strong><span class="theme">Buyers</span><span class="cav">Read through Digital Commerce 360's coverage. The original Responsive report was not opened.</span></td>
-          <td><span class="srcname"><a href="https://www.digitalcommerce360.com/2026/01/05/ai-reshapes-b2b-buying-rfps/">Digital Commerce 360 on Responsive's Inside the Buyer's Mind</a></span><span class="date">5 Jan 2026</span></td>
-          <td>350 business buyers in strategic vendor selection, at organizations that issue at least 10 RFPs a year.</td>
-          <td><span class="conf low"><span class="dots"><i class="on"></i><i></i><i></i></span>Low</span></td></tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
 <style>
 .two{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;margin-top:26px}
 @media (max-width:820px){.two{grid-template-columns:1fr}}
@@ -208,46 +116,6 @@ table.cmp{border-collapse:collapse;width:100%;font-size:14.5px;font-variant-nume
 .read ol{margin:14px 0 0;padding-left:22px;display:grid;gap:12px;max-width:72ch}
 .read li::marker{font-family:var(--mono);color:var(--accent);font-weight:500}
 </style>
-<section class="sec wrap" id="read">
-  <p class="label">What the numbers show</p>
-  <h2>Two charts and a reading</h2>
-  <div class="two">
-    <div class="panel">
-      <h3>Marketers reporting AI know-how</h3>
-      <p class="note">Share of marketers, self-reported. Source S3. The 2025 and 2026 figures come from separate survey waves.</p>
-      <div class="bars" role="img" aria-label="Bar chart. Understand how to use AI: 47 percent in 2025, 68.2 percent in 2026. Know how to measure AI impact: 48 percent in 2025, 67.5 percent in 2026.">
-        <div class="grp"><p class="gl">Understand how to use AI in marketing</p>
-          <div class="row"><span>2025</span><span class="track"><span class="fill y25" style="width:47%"></span></span><b>47%</b></div>
-          <div class="row"><span>2026</span><span class="track"><span class="fill y26" style="width:68.2%"></span></span><b>68.2%</b></div></div>
-        <div class="grp"><p class="gl">Know how to measure AI impact</p>
-          <div class="row"><span>2025</span><span class="track"><span class="fill y25" style="width:48%"></span></span><b>48%</b></div>
-          <div class="row"><span>2026</span><span class="track"><span class="fill y26" style="width:67.5%"></span></span><b>67.5%</b></div></div>
-      </div>
-      <div class="axis" aria-hidden="true"><span></span><span><span>0%</span><span>50%</span><span>100%</span></span><span></span></div>
-    </div>
-    <div class="panel">
-      <h3>AI-ready versus average</h3>
-      <p class="note">Gartner 2026 CMO Spend Survey, source S2. Readiness is self-assessed.</p>
-      <table class="cmp">
-        <thead><tr><th>Measure</th><th>Average</th><th>AI-ready</th></tr></thead>
-        <tbody>
-          <tr><td>Share of marketing budget spent on AI</td><td>15.3%</td><td>21.3%</td></tr>
-          <tr><td>Marketing budget as share of revenue</td><td>7.8%</td><td>8.9%</td></tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
-
-  <div class="read">
-    <h3>My reading, which is mine and not the sources'</h3>
-    <ol>
-      <li><strong>Flat budgets turn AI spend into a trade-off.</strong> With budgets close to flat at 7.8% of revenue and 15.3% of them going to AI, most AI spend is likely to be reallocated. Expect leaders to ask what it replaced and what it returned.</li>
-      <li><strong>Shortlists may form before a vendor is aware.</strong> Half of surveyed software buyers start in a chatbot, and 90% of buyers research before first contact. The practical test is to ask the main chatbots the questions your buyers ask, and see whether you appear in the answers. The samples differ, so read the two figures as a prompt for that test.</li>
-      <li><strong>Confidence in AI skills runs ahead of readiness.</strong> About two in three marketers say they understand AI use, while 30% of CMOs say their organizations are ready to scale it. The samples and questions differ, so this is a question to investigate and not a comparison.</li>
-    </ol>
-  </div>
-</section>
-
 <style>
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:26px 0 0;padding:0;list-style:none;counter-reset:s}
 .steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);padding:16px;font-size:15px}
@@ -393,7 +261,148 @@ table.res tr:last-child td{border-bottom:0}
 .limits li::marker{color:var(--accent)}
 h3.sh{font-size:1.25rem;margin:38px 0 4px}
 </style>
-<section class="sec wrap" id="estimation">
+<style>
+.habits{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0 0}
+@media (max-width:760px){.habits{grid-template-columns:1fr}}
+.habit{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);padding:18px;display:flex;flex-direction:column;gap:8px}
+.habit .n{font-family:var(--mono);font-size:12px;color:var(--accent)}
+.habit h3{font-size:1.1rem}
+.habit p{margin:0;font-size:15px}
+.habit .see{margin-top:auto;padding-top:6px;font-family:var(--mono);font-size:12.5px;color:var(--muted)}
+.habit .see a{color:var(--ink)}
+.ai{margin-top:30px;border-top:4px solid var(--ink);padding-top:16px}
+.ai h3{font-size:1.2rem}
+.ai .lead{max-width:68ch;margin:8px 0 0}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:18px 0 0;padding:0;list-style:none;counter-reset:f}
+.flow li{counter-increment:f;background:var(--card);border:1px solid var(--line);padding:16px;font-size:15px}
+.flow li::before{content:counter(f);display:block;font-family:var(--mono);color:var(--accent);margin-bottom:6px}
+.flow b{display:block;font-family:var(--display);font-stretch:112%;font-weight:700;margin-bottom:2px}
+.flow .who{display:block;font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+@media (max-width:900px){.flow{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.flow{grid-template-columns:1fr}}
+</style>
+<style>
+.contact{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:baseline;margin-top:18px}
+.contact a,.contact span{font-size:17px}
+footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);font-size:13.5px}
+</style>
+
+<style>
+.shell{display:grid;grid-template-columns:260px minmax(0,1fr);min-height:100vh}
+.side{position:sticky;top:0;align-self:start;height:100vh;overflow-y:auto;border-right:1px solid var(--line);background:var(--card);padding:22px 18px;display:flex;flex-direction:column;gap:6px}
+.side .brand{font-family:var(--display);font-stretch:118%;font-weight:700;font-size:18px;line-height:1.15}
+.side .role{font-family:var(--mono);font-size:12px;color:var(--muted);margin:4px 0 18px}
+.side .grp{font-family:var(--mono);font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin:16px 0 4px}
+.side nav a{display:block;padding:8px 10px;border-left:3px solid transparent;text-decoration:none;font-size:15px;color:var(--ink)}
+.side nav a:hover{background:var(--paper)}
+.side nav a[aria-current="page"]{border-left-color:var(--accent);background:var(--paper);font-weight:600}
+.side .foot{margin-top:auto;padding-top:18px;display:grid;gap:10px;font-family:var(--mono);font-size:11.5px;color:var(--muted)}
+.themebtn{font-family:var(--mono);font-size:12px;padding:6px 10px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer;text-align:left}
+.stage{min-width:0}
+.stage .sec:first-child,.stage .hero{border-top:0}
+.hero{padding:56px 20px 36px}
+.hero .label{margin:0}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+a.card{display:flex;flex-direction:column;gap:8px;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);padding:20px;text-decoration:none;color:var(--ink)}
+a.card:hover{border-color:var(--ink);border-top-color:var(--accent)}
+a.card h3{font-size:1.25rem}
+a.card p{margin:0;font-size:15px}
+a.card .go{margin-top:auto;padding-top:8px;font-family:var(--mono);font-size:13px;color:var(--accent)}
+a.card .go::after{content:" \2192"}
+.pager{display:flex;justify-content:space-between;gap:16px;padding-top:28px;padding-bottom:28px;border-top:1px solid var(--line)}
+.pg{display:flex;flex-direction:column;gap:2px;text-decoration:none;font-weight:600;max-width:46%}
+.pg span{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:400}
+.pg.next{text-align:right;margin-left:auto}
+.pg:hover{color:var(--accent)}
+.mbar{display:none}
+.stage footer{border-top:1px solid var(--line)}
+@media (max-width:900px){
+  .shell{grid-template-columns:1fr}
+  .mbar{display:flex;position:sticky;top:0;z-index:20;justify-content:space-between;align-items:center;padding:10px 16px;background:var(--card);border-bottom:1px solid var(--line)}
+  .mbar .brand{font-family:var(--display);font-stretch:118%;font-weight:700}
+  .mbar button{font-family:var(--mono);font-size:13px;padding:7px 12px;border:1px solid var(--ink);background:var(--paper);color:var(--ink);cursor:pointer}
+  .side{position:fixed;inset:49px 0 0 0;height:auto;align-self:stretch;z-index:19;transform:translateX(-100%);visibility:hidden;transition:transform .2s}
+  .side.open{transform:none;visibility:visible}
+  .side .brand,.side .role{display:none}
+  .cards{grid-template-columns:1fr}
+  .hero{padding-top:36px}
+}
+.view:focus{outline:none}
+.jumps{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.jumps .chip{text-decoration:none;display:inline-block}
+</style>
+<div class="shell">
+<aside class="side" id="side" aria-label="Portfolio menu"><div class="brand">Christina Gaikwad</div><div class="role">B2B marketing intelligence</div><nav aria-label="Pages"><p class="grp">Overview</p><a href="#/home" data-r="home">Home</a><p class="grp">Case study 1</p><a href="#/ai-brief" data-r="ai-brief">AI in B2B marketing</a><p class="grp">Case study 2</p><a href="#/estimate" data-r="estimate">India e-2W estimate</a><p class="grp">Evidence</p><a href="#/sources" data-r="sources">Sources and limits</a><p class="grp">About</p><a href="#/method" data-r="method">How I work</a><a href="#/contact" data-r="contact">Contact</a></nav>
+<div class="foot"><button class="themebtn" id="themebtn" type="button">Switch to dark</button><span>Public sources only. Not employer or client work.</span></div></aside>
+<div class="stage">
+<div class="mbar"><span class="brand">Christina Gaikwad</span><button id="menubtn" type="button" aria-expanded="false" aria-controls="side">Menu</button></div>
+<main>
+<div class="view" id="v-home" tabindex="-1" hidden><section class="wrap hero">
+    <p class="label">B2B marketing intelligence</p>
+    <h1>Intelligence that shows <mark>its working</mark>.</h1>
+    <p class="lede">A lead list tells you who showed up. I care about who was worth the trip. I turn market signals, account data and campaign results into reports that leaders use to decide where budget and attention go. Two sample projects are inside, both built from public information only.</p>
+    <ul class="facts">
+      <li>Nearly five years across market research, ABM and customer marketing</li>
+      <li>Kolkata, India</li>
+      <li>Open to remote, hybrid and on-site roles</li>
+    </ul>
+  </section>
+<section class="sec wrap" id="projects"><p class="label">Two sample projects</p><h2>Start with either one</h2>
+<div class="cards">
+<a class="card" href="#/ai-brief"><span class="label">Case study 1</span><h3>B2B marketing and AI, December 2026</h3><p>A one-page intelligence brief on AI budgets, marketing skills and how buyers research vendors, with a ledger rating every source.</p><span class="go">Open the brief</span></a>
+<a class="card" href="#/estimate"><span class="label">Case study 2</span><h3>India's electric two-wheeler market to FY31</h3><p>A market estimate with low, base and high cases, every assumption explained and the one that matters most named.</p><span class="go">Open the estimate</span></a>
+</div></section></div>
+<div class="view" id="v-ai-brief" tabindex="-1" hidden><section class="sec wrap" id="dashboard">
+  <p class="sample-tag">SAMPLE PROJECT, BUILT FOR THIS PORTFOLIO FROM PUBLIC SOURCES. NOT EMPLOYER OR CLIENT WORK.</p>
+  <h2>B2B marketing and AI, December 2026 edition</h2>
+  <p class="intro">A one-page intelligence brief on how AI is changing marketing budgets, marketing skills and the way B2B buyers research vendors. Each figure was opened at its source or, where that was not possible, read through a named second report, in December 2026. The <a href="#/sources" data-jump="ledger">ledger on the sources page</a> shows how far each one can be trusted.</p>
+
+  <div class="tiles">
+    <div class="tile"><span class="num">15.3%</span><p>of marketing budgets now goes to AI initiatives. Total marketing budgets sit at 7.8% of company revenue.</p><span class="src">S2 · Gartner, May 2026</span></div>
+    <div class="tile"><span class="num">51%</span><p>of B2B software buyers start research in an AI chatbot more often than in Google.</p><span class="src">S5 · G2, March 2026</span></div>
+    <div class="tile"><span class="num">68.2%</span><p>of marketers say they understand how to use AI in marketing, up from 47% a year earlier.</p><span class="src">S3 · HubSpot, 2026</span></div>
+  </div>
+</section>
+<section class="sec wrap" id="read">
+  <p class="label">What the numbers show</p>
+  <h2>Two charts and a reading</h2>
+  <div class="two">
+    <div class="panel">
+      <h3>Marketers reporting AI know-how</h3>
+      <p class="note">Share of marketers, self-reported. Source S3. The 2025 and 2026 figures come from separate survey waves.</p>
+      <div class="bars" role="img" aria-label="Bar chart. Understand how to use AI: 47 percent in 2025, 68.2 percent in 2026. Know how to measure AI impact: 48 percent in 2025, 67.5 percent in 2026.">
+        <div class="grp"><p class="gl">Understand how to use AI in marketing</p>
+          <div class="row"><span>2025</span><span class="track"><span class="fill y25" style="width:47%"></span></span><b>47%</b></div>
+          <div class="row"><span>2026</span><span class="track"><span class="fill y26" style="width:68.2%"></span></span><b>68.2%</b></div></div>
+        <div class="grp"><p class="gl">Know how to measure AI impact</p>
+          <div class="row"><span>2025</span><span class="track"><span class="fill y25" style="width:48%"></span></span><b>48%</b></div>
+          <div class="row"><span>2026</span><span class="track"><span class="fill y26" style="width:67.5%"></span></span><b>67.5%</b></div></div>
+      </div>
+      <div class="axis" aria-hidden="true"><span></span><span><span>0%</span><span>50%</span><span>100%</span></span><span></span></div>
+    </div>
+    <div class="panel">
+      <h3>AI-ready versus average</h3>
+      <p class="note">Gartner 2026 CMO Spend Survey, source S2. Readiness is self-assessed.</p>
+      <table class="cmp">
+        <thead><tr><th>Measure</th><th>Average</th><th>AI-ready</th></tr></thead>
+        <tbody>
+          <tr><td>Share of marketing budget spent on AI</td><td>15.3%</td><td>21.3%</td></tr>
+          <tr><td>Marketing budget as share of revenue</td><td>7.8%</td><td>8.9%</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="read">
+    <h3>My reading, which is mine and not the sources'</h3>
+    <ol>
+      <li><strong>Flat budgets turn AI spend into a trade-off.</strong> With budgets close to flat at 7.8% of revenue and 15.3% of them going to AI, most AI spend is likely to be reallocated. Expect leaders to ask what it replaced and what it returned.</li>
+      <li><strong>Shortlists may form before a vendor is aware.</strong> Half of surveyed software buyers start in a chatbot, and 90% of buyers research before first contact. The practical test is to ask the main chatbots the questions your buyers ask, and see whether you appear in the answers. The samples differ, so read the two figures as a prompt for that test.</li>
+      <li><strong>Confidence in AI skills runs ahead of readiness.</strong> About two in three marketers say they understand AI use, while 30% of CMOs say their organizations are ready to scale it. The samples and questions differ, so this is a question to investigate and not a comparison.</li>
+    </ol>
+  </div>
+</section><nav class="pager wrap" aria-label="Page navigation"><a class="pg prev" href="#/home"><span>Previous</span>Home</a><a class="pg next" href="#/estimate"><span>Next</span>India e-2W estimate</a></nav></div>
+<div class="view" id="v-estimate" tabindex="-1" hidden><section class="sec wrap" id="estimation">
   <p class="sample-tag">SAMPLE PROJECT, BUILT FOR THIS PORTFOLIO FROM PUBLIC SOURCES. NOT EMPLOYER OR CLIENT WORK.</p>
   <p class="label">Case study 2</p>
   <h2>How big will India's electric two-wheeler market be by FY31?</h2>
@@ -422,7 +431,7 @@ h3.sh{font-size:1.25rem;margin:38px 0 4px}
   <div class="formula">Units = all two-wheelers x EV share<br>Value = units x blended ex-showroom price</div>
 
   <h3 class="sh">3. Assumptions, with the reason for each</h3>
-  <p class="intro">These are mine. Sourced facts are tagged to the ledger further down. Judgement calls are labelled as such.</p>
+  <p class="intro">These are mine. Sourced facts are tagged to the <a href="#/sources">source ledger</a>. Judgement calls are labelled as such.</p>
   <div style="height:14px"></div>
   <div class="tablewrap" tabindex="0" aria-label="Assumptions table">
     <table class="ledger assume">
@@ -470,7 +479,66 @@ h3.sh{font-size:1.25rem;margin:38px 0 4px}
     </ol>
   </div>
 
-  <h3 class="sh">6. Limits</h3>
+  </section><nav class="pager wrap" aria-label="Page navigation"><a class="pg prev" href="#/ai-brief"><span>Previous</span>AI in B2B marketing</a><a class="pg next" href="#/sources"><span>Next</span>Sources and limits</a></nav></div>
+<div class="view" id="v-sources" tabindex="-1" hidden><section class="sec wrap" id="srchead"><p class="label">Evidence</p><h2>Sources and limits</h2>
+<p class="intro">Every figure in both case studies is traced here, with its publisher, date, sample and a confidence rating. Jump to a ledger:</p>
+<div class="jumps"><a class="chip" href="#/sources" data-jump="ledger">Case study 1: AI in B2B marketing</a><a class="chip" href="#/sources" data-jump="sources">Case study 2: India e-2W estimate</a></div></section>
+<section class="sec wrap" id="ledger">
+  <p class="label">Case study 1 · Verification ledger</p>
+  <h2>Seven signals, each traced to its source</h2>
+  <p class="intro">Confidence reflects the sample, who published it and whether I could open the original. It is not a view on whether the finding is right.</p>
+  <div style="height:18px"></div>
+  <div class="chips" role="group" aria-label="Filter signals by theme">
+    <button class="chip" type="button" data-f="all" aria-pressed="true">All</button>
+    <button class="chip" type="button" data-f="Budgets" aria-pressed="false">Budgets</button>
+    <button class="chip" type="button" data-f="Capability" aria-pressed="false">Capability</button>
+    <button class="chip" type="button" data-f="Buyers" aria-pressed="false">Buyers</button>
+  </div>
+  <p class="count" id="count" aria-live="polite">Showing 7 of 7</p>
+  <div class="tablewrap" tabindex="0" aria-label="Verification ledger table">
+    <table class="ledger">
+      <thead><tr><th>ID</th><th>Signal</th><th>Source</th><th>Sample</th><th>Confidence</th></tr></thead>
+      <tbody id="rows">
+        <tr data-t="Budgets"><td class="id">S1</td>
+          <td class="sig"><strong>Marketing budgets are flat at 7.8% of company revenue</strong>, against 7.7% in 2025.<span class="theme">Budgets</span><span class="cav">Large-company, Western sample. The Gartner page could not be retrieved in full, so the figure was matched against Marketing Dive's coverage.</span></td>
+          <td><span class="srcname"><a href="https://www.gartner.com/en/newsroom/press-releases/2026-05-11-gartner-2026-cmo-spend-survey-finds-cmos-allocate-15-point-3-percent-of-marketing-budgets-to-ai-but-only-30-percent-are-ready-to-scale-ai-capabilities">Gartner 2026 CMO Spend Survey</a></span><span class="date">11 May 2026</span> · <a href="https://www.marketingdive.com/news/ai-remains-a-top-priority-for-cmos-but-spending-lags/819806/">cross-check</a></td>
+          <td>401 CMOs and marketing leaders in North America, the UK and Europe, mostly at companies above $1B revenue. Fielded Jan to Mar 2026.</td>
+          <td><span class="conf high"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i></span>High</span></td></tr>
+        <tr data-t="Budgets"><td class="id">S2</td>
+          <td class="sig"><strong>CMOs put 15.3% of marketing budgets into AI</strong>, yet only 30% say their organizations are ready to scale it. 70% call becoming an AI leader a critical 2026 goal. Organizations rated AI-ready spend 21.3% of budget on AI and hold budgets of 8.9% of revenue.<span class="theme">Budgets</span><span class="cav">Same survey as S1, same caveats. Readiness is the respondent's own judgement.</span></td>
+          <td><span class="srcname"><a href="https://www.gartner.com/en/newsroom/press-releases/2026-05-11-gartner-2026-cmo-spend-survey-finds-cmos-allocate-15-point-3-percent-of-marketing-budgets-to-ai-but-only-30-percent-are-ready-to-scale-ai-capabilities">Gartner 2026 CMO Spend Survey</a></span><span class="date">11 May 2026</span> · <a href="https://www.marketingdive.com/news/ai-remains-a-top-priority-for-cmos-but-spending-lags/819806/">cross-check</a></td>
+          <td>As S1.</td>
+          <td><span class="conf high"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i></span>High</span></td></tr>
+        <tr data-t="Capability"><td class="id">S3</td>
+          <td class="sig"><strong>68.2% of marketers say they understand how to use AI</strong> (47% in 2025). <strong>67.5% say they know how to measure its impact</strong> (48% in 2025).<span class="theme">Capability</span><span class="cav">Self-reported, and "understand" is not the same as skilled. HubSpot sells marketing software. The page gives "over 1,500" marketers but no exact count or fieldwork dates. 2025 and 2026 are separate survey waves.</span></td>
+          <td><span class="srcname"><a href="https://blog.hubspot.com/marketing/inbound-marketing-data">HubSpot 2026 State of Marketing</a></span><span class="date">Page updated 04/10/26, as shown</span></td>
+          <td>Over 1,500 global B2B and B2C marketers.</td>
+          <td><span class="conf med"><span class="dots"><i class="on"></i><i class="on"></i><i></i></span>Medium</span></td></tr>
+        <tr data-t="Capability"><td class="id">S4</td>
+          <td class="sig"><strong>Nearly nine in ten respondents report regular AI use in at least one function.</strong> Marketing and sales is the function most often linked to revenue gains from AI.<span class="theme">Capability</span><span class="cav">Self-reported. Revenue gains are what respondents report, not measured results. The page does not give the share using gen AI in marketing and sales, so none is quoted here.</span></td>
+          <td><span class="srcname"><a href="https://www.mckinsey.com/capabilities/operations/our-insights/the-state-of-ai">McKinsey, The state of AI</a></span><span class="date">25 Aug 2026</span></td>
+          <td>1,719 participants from 97 nations. Fielded 4 May to 8 June 2026.</td>
+          <td><span class="conf high"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i></span>High</span></td></tr>
+        <tr data-t="Buyers"><td class="id">S5</td>
+          <td class="sig"><strong>51% of buyers start software research in an AI chatbot more often than in Google.</strong> 71% rely on chatbots somewhere in the research. 93% say chatbots have fundamentally changed how they research.<span class="theme">Buyers</span><span class="cav">Software purchases only, so it may not hold for other categories. The report states that AI is not replacing the buying process.</span></td>
+          <td><span class="srcname"><a href="https://learn.g2.com/g2-2026-ai-search-insight-report">G2 2026 AI Search Insight Report</a></span><span class="date">Fielded Mar 2026</span></td>
+          <td>1,076 B2B decision makers across North America, EMEA and APAC.</td>
+          <td><span class="conf med"><span class="dots"><i class="on"></i><i class="on"></i><i></i></span>Medium</span></td></tr>
+        <tr data-t="Buyers"><td class="id">S6</td>
+          <td class="sig"><strong>66% regularly use AI to research vendors and solutions</strong>, and another 29% do so occasionally. 69% use AI tools daily.<span class="theme">Buyers</span><span class="cav">US only. The page gives 84% in one place and 83% in another for AI use at work, so only the figures above are used. The base for the 66% looks like the 519 respondents who use AI at work; confirm before quoting it as a share of all buyers.</span></td>
+          <td><span class="srcname"><a href="https://www.semrush.com/blog/how-ai-shapes-b2b-buying/">Semrush, How AI shapes B2B buying</a></span><span class="date">8 Jul 2026</span></td>
+          <td>643 US B2B professionals surveyed Mar to Apr 2026. 622 valid responses, 519 of them AI users.</td>
+          <td><span class="conf med"><span class="dots"><i class="on"></i><i class="on"></i><i></i></span>Medium</span></td></tr>
+        <tr data-t="Buyers"><td class="id">S7</td>
+          <td class="sig"><strong>90% of buyers research before their first contact with a vendor.</strong><span class="theme">Buyers</span><span class="cav">Read through Digital Commerce 360's coverage. The original Responsive report was not opened.</span></td>
+          <td><span class="srcname"><a href="https://www.digitalcommerce360.com/2026/01/05/ai-reshapes-b2b-buying-rfps/">Digital Commerce 360 on Responsive's Inside the Buyer's Mind</a></span><span class="date">5 Jan 2026</span></td>
+          <td>350 business buyers in strategic vendor selection, at organizations that issue at least 10 RFPs a year.</td>
+          <td><span class="conf low"><span class="dots"><i class="on"></i><i></i><i></i></span>Low</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+<section class="sec wrap" id="sources"><p class="sample-tag">SAMPLE PROJECT, BUILT FOR THIS PORTFOLIO FROM PUBLIC SOURCES. NOT EMPLOYER OR CLIENT WORK.</p><p class="label">Case study 2</p><h2>Limits and source ledger</h2><p class="intro">What would change the India electric two-wheeler estimate, and where every input came from.</p><h3 class="sh">Limits</h3>
   <ul class="limits">
     <li>The subsidy is fund-limited. If its allocation runs out before March 2028, the Rs 5,000 saving can disappear, and that would hit the entry models first (M4).</li>
     <li>Fuel prices drove part of the 2026 surge (M5). If they fall back, the low case is closer to the truth than the base.</li>
@@ -479,7 +547,7 @@ h3.sh{font-size:1.25rem;margin:38px 0 4px}
     <li>Most inputs were read from publisher excerpts, and the ledger says which. Original filings and notifications were not opened.</li>
   </ul>
 
-  <h3 class="sh">7. Source ledger</h3>
+  <h3 class="sh">Source ledger</h3>
   <p class="intro">Confidence reflects who published the figure, whether sources agree and whether I could open the original. It is not a view on whether the finding is right.</p>
   <div style="height:18px"></div>
   <div class="tablewrap" tabindex="0" aria-label="Estimation source ledger table">
@@ -488,41 +556,16 @@ h3.sh{font-size:1.25rem;margin:38px 0 4px}
       <tbody id="mrows"><tr><td class="id">M1</td><td class="sig"><strong>FY26 retail electric two-wheelers: 1,401,818</strong>, up 21.8% from 1,150,790. Share of all two-wheelers 6.54%, up from 6.09%. March 2026 alone reached 190,941.<span class="cav">Three outlets agree within 0.02%. One later article gives 1.46 million and was not used. Read from publisher excerpts.</span></td><td><a href="https://www.autocarpro.in/news/indias-e2w-market-surges-2181-crosses-14-lakh-units-in-fy2026-132010">FADA data, via Autocar Professional</a><span class="date">22 May 2026</span> · <a href="https://www.autocarpro.in/news/india-e2w-registrations-rise-22-to-14-million-units-in-fy26-penetration-at-65-131923">Autocar Professional, 1 Apr 2026</a> · cross-check: Vahan, <a href="https://www.business-standard.com/industry/auto/ev-sales-surge-in-fy26-on-strong-q4-push-vahan-data-126040101172_1.html">Business Standard</a></td><td>FY26 base year.</td><td><span class="conf high"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i></span>High</span></td></tr><tr><td class="id">M2</td><td class="sig"><strong>All two-wheelers sold in FY26: 21.41 million</strong>, up 13.4% (FY25: 18.89 million). A GST cut in September 2025 narrowed the price gap between petrol and electric models.<span class="cav">Petrol and electric together. The GST effect is the publisher's reading. Excerpt only.</span></td><td><a href="https://www.autocarpro.in/analysis/a-come-back-year-for-two-wheelers-132087">Autocar Professional</a><span class="date">13 Apr 2026</span></td><td>Total market, and the share calculation.</td><td><span class="conf high"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i></span>High</span></td></tr><tr><td class="id">M3</td><td class="sig"><strong>Registrations April to November FY27: 1,557,719.</strong> That is 1,108,606 for April to September, 225,557 in October and 223,556 in November.<span class="cav">Outlets differ by up to 5% for the same month (October ran from 215,000 to 225,600). One outlet's H1 FY26 base is 582,027 and another's is 639,762, so year-on-year percentages do not compare across sources. I used levels from one series.</span></td><td><a href="https://www.autocarpro.in/news/electric-two-wheeler-registrations-cross-1-million-in-h1-fy27-as-september-volumes-surge-85-percent-135022">Vahan via Nuvama, Autocar Professional</a><span class="date">Oct 2026</span> · <a href="https://yourstory.com/2026/12/ola-electric-slips-out-of-top-5-in-ev-sales-in-november">YourStory</a><span class="date">Dec 2026</span></td><td>FY27 actuals to date.</td><td><span class="conf med"><span class="dots"><i class="on"></i><i class="on"></i><i></i></span>Medium</span></td></tr><tr><td class="id">M4</td><td class="sig"><strong>The central subsidy for electric two-wheelers is Rs 2,500 per kWh, capped at Rs 5,000 per vehicle</strong>, half the FY25 rate. It now runs to 31 March 2028, is fund-limited and covers vehicles with an ex-factory price up to Rs 1.5 lakh.<span class="cav">The subsidy lapsed on 31 July and was restored in August, so early-August articles saying it had ended are out of date. Notification date not stated. The government notification was not opened.</span></td><td><a href="https://www.autocarindia.com/industry/pm-e-drive-subsidy-for-electric-two-wheelers-extended-to-march-2028-440459">Autocar India</a><span class="date">12 Aug 2026</span></td><td>Reason the share gain slows in the base case.</td><td><span class="conf med"><span class="dots"><i class="on"></i><i class="on"></i><i></i></span>Medium</span></td></tr><tr><td class="id">M5</td><td class="sig"><strong>Petrol rose from Rs 104.21 to Rs 111.21 a litre in Mumbai</strong> after four hikes from 15 May 2026. Electric two-wheeler sales rose 63% year on year in May.<span class="cav">The link between price and sales is the publisher's inference. Excerpt only.</span></td><td><a href="https://www.autocarpro.in/analysis-sales/petrol-price-hikes-accelerate-e-2w-sales-for-tvs-bajaj-ather-hero-vida-ola-and-gem-in-may-132889">Autocar Professional</a><span class="date">2 Jun 2026</span></td><td>Driver behind the low and base Dec to Mar run-rates.</td><td><span class="conf med"><span class="dots"><i class="on"></i><i class="on"></i><i></i></span>Medium</span></td></tr><tr><td class="id">M6</td><td class="sig"><strong>Price anchors.</strong> Hero Vida VX2Go from Rs 77,590. Bajaj Chetak C2501 at Rs 91,399. TVS Orbiter V1 at Rs 84,500 in Delhi, with subsidy. Ather's weighted average ex-showroom price was about Rs 1.64 lakh in Q2 FY27, up Rs 14,000 from Q4 FY26.<span class="cav">List prices are not sales-weighted, so the blended price is my assumption and not an observed average. The Ather figure comes from a secondary summary and the company deck was not opened.</span></td><td><a href="https://ackodrive.com/news/electric-two-wheeler-retail-sales-rise-2-3-in-india-amid-shift-in-buyer-behaviour-fada/">Acko Drive</a> · <a href="https://www.autocarindia.com/bike-news/tvs-motor-leads-electric-two-wheeler-sales-in-february-439120">Autocar India</a> · Ather Q2 FY27 earnings call, 27 Oct 2026, via a secondary summary</td><td>Blended price in the value estimate.</td><td><span class="conf low"><span class="dots"><i class="on"></i><i></i><i></i></span>Low</span></td></tr><tr><td class="id">M7</td><td class="sig"><strong>A forecast made in early 2026 expected electric two-wheeler volumes to grow 16 to 18% in FY27</strong>, after 12 to 13% in FY26. FY26 came in at 21.8%, and April to September FY27 alone is up 73% on one series.<span class="cav">Made before the fuel-price rise. Excerpt only.</span></td><td><a href="https://www.business-standard.com/industry/auto/rare-earth-relief-revive-ev-two-wheeler-growth-126020401598_1.html">Crisil Ratings, via Business Standard</a><span class="date">Early 2026</span></td><td>A caution on point forecasts. Not an input.</td><td><span class="conf med"><span class="dots"><i class="on"></i><i class="on"></i><i></i></span>Medium</span></td></tr><tr><td class="id">M8</td><td class="sig"><strong>Supply is limiting sales.</strong> Ather estimates about 20,000 retail sales a month are missed for lack of supply. TVS plans to lift output from 60,000 to 65,000 a month to about 80,000.<span class="cav">Company statements about its own demand. Excerpts only.</span></td><td><a href="https://inc42.com/buzz/e2w-registrations-rise-2-9-mom-to-2-15-lakh-in-october-tvs-hero-gain-market-share/">Inc42</a> · <a href="https://www.autocarpro.in/news/diwali-comes-early-for-electric-2ws-october-sales-cross-223000-tvs-delivers-record-60429-units-135631">Autocar Professional</a><span class="date">Oct to Nov 2026</span></td><td>Support for the high-case run-rate.</td><td><span class="conf med"><span class="dots"><i class="on"></i><i class="on"></i><i></i></span>Medium</span></td></tr><tr><td class="id">M9</td><td class="sig"><strong>Share is moving to established makers.</strong> Ola Electric delivered 85,645 units in H1 FY27, down 23%, and holds 8% of the market against 17% a year earlier. TVS holds about 26% and Ather about 16%.<span class="cav">Retail counts as the publishers compile them. Excerpts only.</span></td><td><a href="https://www.autocarpro.in/analysis/record-207850-e-2w-sales-in-september-power-h1-fy027s-112-million-units-135143">Autocar Professional</a> · <a href="https://www.autocarindia.com/industry/ev-two-wheeler-sales-crosses-11-lakh-units-in-fy2027-440987">Autocar India</a><span class="date">Oct 2026</span></td><td>Ather's share, used in the blended price.</td><td><span class="conf med"><span class="dots"><i class="on"></i><i class="on"></i><i></i></span>Medium</span></td></tr></tbody>
     </table>
   </div>
-</section>
-
-
-
-
-
-<style>
-.habits{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0 0}
-@media (max-width:760px){.habits{grid-template-columns:1fr}}
-.habit{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);padding:18px;display:flex;flex-direction:column;gap:8px}
-.habit .n{font-family:var(--mono);font-size:12px;color:var(--accent)}
-.habit h3{font-size:1.1rem}
-.habit p{margin:0;font-size:15px}
-.habit .see{margin-top:auto;padding-top:6px;font-family:var(--mono);font-size:12.5px;color:var(--muted)}
-.habit .see a{color:var(--ink)}
-.ai{margin-top:30px;border-top:4px solid var(--ink);padding-top:16px}
-.ai h3{font-size:1.2rem}
-.ai .lead{max-width:68ch;margin:8px 0 0}
-.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:18px 0 0;padding:0;list-style:none;counter-reset:f}
-.flow li{counter-increment:f;background:var(--card);border:1px solid var(--line);padding:16px;font-size:15px}
-.flow li::before{content:counter(f);display:block;font-family:var(--mono);color:var(--accent);margin-bottom:6px}
-.flow b{display:block;font-family:var(--display);font-stretch:112%;font-weight:700;margin-bottom:2px}
-.flow .who{display:block;font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
-@media (max-width:900px){.flow{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:520px){.flow{grid-template-columns:1fr}}
-</style>
-<section class="sec wrap" id="method">
+</section><nav class="pager wrap" aria-label="Page navigation"><a class="pg prev" href="#/estimate"><span>Previous</span>India e-2W estimate</a><a class="pg next" href="#/method"><span>Next</span>How I work</a></nav></div>
+<div class="view" id="v-method" tabindex="-1" hidden><section class="sec wrap" id="method">
   <p class="label">How I work</p>
   <h2>Four habits, each one visible on this page</h2>
   <p class="intro">Anyone can say they are careful. These are the habits behind the two samples above, and each card points to the place where you can check it.</p>
   <div class="habits">
-    <div class="habit"><span class="n">01</span><h3>Trace every figure to its source</h3><p>Each number carries its publisher, its date and its sample. Where I could only read an excerpt or a second report, the ledger says so, because a reader should know how far to lean on it.</p><span class="see">See it: <a href="#ledger">dashboard ledger</a> and <a href="#estimation">estimation ledger</a></span></div>
-    <div class="habit"><span class="n">02</span><h3>State the base behind every percentage</h3><p>Who was asked, how many, where and when. I also flag when two figures come from different samples and should not be compared, so a tidy contrast does not mislead.</p><span class="see">See it: caveats on S3 and S6 in the <a href="#ledger">ledger</a>, and M3 in the <a href="#estimation">estimation ledger</a></span></div>
-    <div class="habit"><span class="n">03</span><h3>Rate confidence and show a range</h3><p>Sources differ in quality, so each gets a high, medium or low rating with a reason. Estimates come as low, base and high cases, and I name the one assumption that moves the answer most.</p><span class="see">See it: the <a href="#estimation">case sizing and sensitivity table</a></span></div>
-    <div class="habit"><span class="n">04</span><h3>Keep my reading apart from the data</h3><p>Interpretation sits in its own block, labelled as mine. A reader can disagree with my reading without having to doubt the figures underneath it.</p><span class="see">See it: the <a href="#read">reading block</a> in each case study</span></div>
+    <div class="habit"><span class="n">01</span><h3>Trace every figure to its source</h3><p>Each number carries its publisher, its date and its sample. Where I could only read an excerpt or a second report, the ledger says so, because a reader should know how far to lean on it.</p><span class="see">See it: <a href="#/sources" data-jump="ledger">dashboard ledger</a> and <a href="#/sources" data-jump="sources">estimation ledger</a></span></div>
+    <div class="habit"><span class="n">02</span><h3>State the base behind every percentage</h3><p>Who was asked, how many, where and when. I also flag when two figures come from different samples and should not be compared, so a tidy contrast does not mislead.</p><span class="see">See it: caveats on S3 and S6 in the <a href="#/sources" data-jump="ledger">ledger</a>, and M3 in the <a href="#/sources" data-jump="sources">estimation ledger</a></span></div>
+    <div class="habit"><span class="n">03</span><h3>Rate confidence and show a range</h3><p>Sources differ in quality, so each gets a high, medium or low rating with a reason. Estimates come as low, base and high cases, and I name the one assumption that moves the answer most.</p><span class="see">See it: the <a href="#/estimate">case sizing and sensitivity table</a></span></div>
+    <div class="habit"><span class="n">04</span><h3>Keep my reading apart from the data</h3><p>Interpretation sits in its own block, labelled as mine. A reader can disagree with my reading without having to doubt the figures underneath it.</p><span class="see">See it: the <a href="#/ai-brief">reading block</a> in each case study</span></div>
   </div>
 
   <div class="ai">
@@ -535,14 +578,8 @@ h3.sh{font-size:1.25rem;margin:38px 0 4px}
       <li><span class="who">Me</span><b>Own</b>I am accountable for every number in a brief, whichever tool produced the first draft.</li>
     </ol>
   </div>
-</section>
-
-<style>
-.contact{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:baseline;margin-top:18px}
-.contact a,.contact span{font-size:17px}
-footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);font-size:13.5px}
-</style>
-<section class="sec wrap" id="contact">
+</section><nav class="pager wrap" aria-label="Page navigation"><a class="pg prev" href="#/sources"><span>Previous</span>Sources and limits</a><a class="pg next" href="#/contact"><span>Next</span>Contact</a></nav></div>
+<div class="view" id="v-contact" tabindex="-1" hidden><section class="sec wrap" id="contact">
   <p class="label">Contact</p>
   <h2>Let's compare notes</h2>
   <p class="intro">If you are building marketing intelligence, marketing operations or customer marketing in a B2B business, I would like to hear from you.</p>
@@ -550,12 +587,10 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);f
     <a href="https://www.linkedin.com/in/christinagaikwad/">LinkedIn profile</a>
     <span class="mono">cgaikwad.work@gmail.com</span>
   </div>
-</section>
+</section><nav class="pager wrap" aria-label="Page navigation"><a class="pg prev" href="#/method"><span>Previous</span>How I work</a><span></span></nav></div>
 </main>
-<footer>
-  <div class="wrap">Sources checked in December 2026. Both samples use public information only and are not employer or client work. Interpretation is the author's own.</div>
-</footer>
-
+<footer><div class="wrap" style="padding-top:22px;padding-bottom:40px;color:var(--muted);font-size:13.5px">Sources checked in December 2026. Both samples use public information only and are not employer or client work. Interpretation is the author's own.</div></footer>
+</div></div>
 <script>
 (function(){
   var chips=document.querySelectorAll('.chip');
@@ -572,6 +607,37 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);f
       count.textContent='Showing '+n+' of '+rows.length;
     });
   });
+})();
+</script>
+<script>
+(function(){
+  var R={"home":"Home","ai-brief":"AI in B2B marketing","estimate":"India e-2W estimate","sources":"Sources and limits","method":"How I work","contact":"Contact"};
+  var L={"dashboard":"ai-brief","read":"ai-brief","ledger":"sources","estimation":"estimate","method":"method","contact":"contact"};
+  var views=document.querySelectorAll('.view'),links=document.querySelectorAll('.side nav a'),side=document.getElementById('side'),mb=document.getElementById('menubtn');
+  function route(){
+    var h=(location.hash||'').replace(/^#\/?/,'');
+    if(L[h]) h=L[h];
+    if(!R[h]) h='home';
+    views.forEach(function(v){v.hidden=(v.id!=='v-'+h);});
+    links.forEach(function(a){ if(a.getAttribute('data-r')===h) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current'); });
+    document.title=(h==='home'?'Christina Gaikwad Portfolio':R[h]+' | Christina Gaikwad');
+    window.scrollTo(0,0);
+    var v=document.getElementById('v-'+h); if(v) v.focus({preventScroll:true});
+    side.classList.remove('open'); mb.setAttribute('aria-expanded','false');
+  }
+  window.addEventListener('hashchange',route); route();
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[data-jump]'); if(!a) return;
+    e.preventDefault(); var id=a.getAttribute('data-jump');
+    function go(){var t=document.getElementById(id); if(t) t.scrollIntoView({behavior:'smooth',block:'start'});}
+    if(location.hash!=='#/sources'){location.hash='#/sources'; setTimeout(go,80);} else go();
+  });
+  mb.addEventListener('click',function(){var o=side.classList.toggle('open');mb.setAttribute('aria-expanded',o?'true':'false');});
+  var tb=document.getElementById('themebtn');
+  function cur(){return document.documentElement.getAttribute('data-theme')||(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');}
+  function label(){tb.textContent=cur()==='dark'?'Switch to light':'Switch to dark';}
+  tb.addEventListener('click',function(){document.documentElement.setAttribute('data-theme',cur()==='dark'?'light':'dark');label();});
+  label();
 })();
 </script>
 </body>
