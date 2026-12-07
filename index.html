@@ -495,20 +495,45 @@ h3.sh{font-size:1.25rem;margin:38px 0 4px}
 
 
 <style>
-.how{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:24px 0 0}
-@media (max-width:760px){.how{grid-template-columns:1fr}}
-.how div{background:var(--card);border:1px solid var(--line);padding:18px}
-.how h3{font-size:1.05rem;margin-bottom:6px}
-.how p{margin:0;font-size:15px}
+.habits{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0 0}
+@media (max-width:760px){.habits{grid-template-columns:1fr}}
+.habit{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);padding:18px;display:flex;flex-direction:column;gap:8px}
+.habit .n{font-family:var(--mono);font-size:12px;color:var(--accent)}
+.habit h3{font-size:1.1rem}
+.habit p{margin:0;font-size:15px}
+.habit .see{margin-top:auto;padding-top:6px;font-family:var(--mono);font-size:12.5px;color:var(--muted)}
+.habit .see a{color:var(--ink)}
+.ai{margin-top:30px;border-top:4px solid var(--ink);padding-top:16px}
+.ai h3{font-size:1.2rem}
+.ai .lead{max-width:68ch;margin:8px 0 0}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:18px 0 0;padding:0;list-style:none;counter-reset:f}
+.flow li{counter-increment:f;background:var(--card);border:1px solid var(--line);padding:16px;font-size:15px}
+.flow li::before{content:counter(f);display:block;font-family:var(--mono);color:var(--accent);margin-bottom:6px}
+.flow b{display:block;font-family:var(--display);font-stretch:112%;font-weight:700;margin-bottom:2px}
+.flow .who{display:block;font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+@media (max-width:900px){.flow{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.flow{grid-template-columns:1fr}}
 </style>
 <section class="sec wrap" id="method">
   <p class="label">How I work</p>
-  <h2>Four habits behind every brief</h2>
-  <div class="how">
-    <div><h3>Open the source</h3><p>Figures come from the source page or report, not from an AI summary or a second-hand post. When I cannot open the original, the ledger says so.</p></div>
-    <div><h3>State the sample</h3><p>Every figure carries who was asked, how many, where and when, because a number without its base misleads.</p></div>
-    <div><h3>Rate the confidence</h3><p>Sources differ in quality. I mark each as high, medium or low and say why, so a reader knows what to lean on.</p></div>
-    <div><h3>Use AI for the first pass</h3><p>I use AI tools to screen and summarize sources quickly. A person checks each claim against its original source before it ships, and the written interpretation is labelled as mine.</p></div>
+  <h2>Four habits, each one visible on this page</h2>
+  <p class="intro">Anyone can say they are careful. These are the habits behind the two samples above, and each card points to the place where you can check it.</p>
+  <div class="habits">
+    <div class="habit"><span class="n">01</span><h3>Trace every figure to its source</h3><p>Each number carries its publisher, its date and its sample. Where I could only read an excerpt or a second report, the ledger says so, because a reader should know how far to lean on it.</p><span class="see">See it: <a href="#ledger">dashboard ledger</a> and <a href="#estimation">estimation ledger</a></span></div>
+    <div class="habit"><span class="n">02</span><h3>State the base behind every percentage</h3><p>Who was asked, how many, where and when. I also flag when two figures come from different samples and should not be compared, so a tidy contrast does not mislead.</p><span class="see">See it: caveats on S3 and S6 in the <a href="#ledger">ledger</a>, and M3 in the <a href="#estimation">estimation ledger</a></span></div>
+    <div class="habit"><span class="n">03</span><h3>Rate confidence and show a range</h3><p>Sources differ in quality, so each gets a high, medium or low rating with a reason. Estimates come as low, base and high cases, and I name the one assumption that moves the answer most.</p><span class="see">See it: the <a href="#estimation">case sizing and sensitivity table</a></span></div>
+    <div class="habit"><span class="n">04</span><h3>Keep my reading apart from the data</h3><p>Interpretation sits in its own block, labelled as mine. A reader can disagree with my reading without having to doubt the figures underneath it.</p><span class="see">See it: the <a href="#read">reading block</a> in each case study</span></div>
+  </div>
+
+  <div class="ai">
+    <h3>Where AI fits in the work</h3>
+    <p class="lead">I use AI tools to move faster on the first pass. Accountability for what ships stays with me.</p>
+    <ol class="flow">
+      <li><span class="who">AI-assisted</span><b>Screen</b>Claude, Gemini and NotebookLM help me screen sources, pull candidate figures and draft a first structure.</li>
+      <li><span class="who">Me</span><b>Check</b>I check each figure against its source page. When I cannot open the original, the ledger records that.</li>
+      <li><span class="who">Me</span><b>Label</b>Interpretation is marked as mine, and confidence is rated, before anything is shared.</li>
+      <li><span class="who">Me</span><b>Own</b>I am accountable for every number in a brief, whichever tool produced the first draft.</li>
+    </ol>
   </div>
 </section>
 
