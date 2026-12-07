@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Christina Gaikwad Portfolio</title>
+<meta name="claude:search" content="A portfolio page for a B2B marketing intelligence specialist. It holds a sample market intelligence dashboard on AI and B2B marketing built only from public sources, with a ledger that shows each figure's source, sample size and confidence, plus a market estimation case study on India's electric two-wheeler market to FY31, with assumptions, low, base and high cases and a source ledger. Report-style layout with filter chips, a ledger table and a bar chart, in light and dark themes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:wght@400;500;600&display=swap">
+<style>
+/* Plan: an analyst's briefing. Cool paper, green-black ink, one vermilion marker used only for key figures.
+   Layout idea: single column, big claim up top, evidence ledger in the middle, method and contact last. */
+:root{
+  --paper:#f1f4f3; --card:#ffffff; --ink:#13211e; --muted:#55645f; --line:#d2dad6;
+  --accent:#d2411b; --good:#1d7a4d; --warn:#9a6a00; --low:#8a3b2b;
+  --display:"Archivo","Helvetica Neue",Arial,sans-serif;
+  --body:"Public Sans","Segoe UI",Arial,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --paper:#0e1614; --card:#16211e; --ink:#e7eeeb; --muted:#9bacA6; --line:#2a3a35;
+    --accent:#ff7a55; --good:#5cc78f; --warn:#e0b34a; --low:#f08a73; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#0e1614; --card:#16211e; --ink:#e7eeeb; --muted:#9bacA6; --line:#2a3a35;
+  --accent:#ff7a55; --good:#5cc78f; --warn:#e0b34a; --low:#f08a73; color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6}
+a{color:var(--ink);text-decoration-color:var(--accent);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--display);font-stretch:118%;font-weight:700;line-height:1.08;text-wrap:balance;margin:0}
+.mono{font-family:var(--mono)}
+.label{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.top .name{font-family:var(--display);font-stretch:118%;font-weight:700;font-size:17px}
+.top nav{display:flex;gap:18px;flex-wrap:wrap}
+.top nav a{font-family:var(--mono);font-size:13px;text-decoration:none;color:var(--muted)}
+.top nav a:hover{color:var(--ink);text-decoration:underline;text-decoration-color:var(--accent)}
+.hero{padding:56px 0 44px}
+.hero h1{font-size:clamp(2.1rem,5.6vw,4rem);max-width:17ch}
+.hero h1 mark{background:none;color:var(--accent)}
+.hero p.lede{max-width:62ch;font-size:18px;color:var(--ink);margin:22px 0 0}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 0;padding:0;list-style:none}
+.facts li{border:1px solid var(--line);background:var(--card);padding:6px 12px;border-radius:999px;font-size:14px}
+</style>
+<header class="wrap">
+  <div class="top">
+    <span class="name">Christina Gaikwad</span>
+    <nav aria-label="Sections">
+      <a href="#dashboard">Dashboard sample</a>
+      <a href="#estimation">Market estimation</a>
+      <a href="#method">How I work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+  <div class="hero">
+    <p class="label">B2B marketing intelligence</p>
+    <h1>Intelligence that shows <mark>its working</mark>.</h1>
+    <p class="lede">A lead list tells you who showed up. I care about who was worth the trip. I turn market signals, account data and campaign results into reports that leaders use to decide where budget and attention go. Below are two sample projects, both built from public information only.</p>
+    <ul class="facts">
+      <li>Nearly five years across market research, ABM and customer marketing</li>
+      <li>Kolkata, India</li>
+      <li>Open to remote, hybrid and on-site roles</li>
+    </ul>
+  </div>
+</header>
+
+<style>
+.sec{padding-top:44px;padding-bottom:44px;border-top:1px solid var(--line)}
+.sec h2{font-size:clamp(1.6rem,3.4vw,2.3rem);max-width:24ch}
+.sec .intro{max-width:66ch;color:var(--ink);margin:14px 0 0}
+.sample-tag{display:inline-block;margin:0 0 14px;padding:4px 10px;border:1px dashed var(--accent);color:var(--accent);font-family:var(--mono);font-size:12px;letter-spacing:.04em}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:28px 0 0}
+.tile{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);padding:18px 18px 16px;display:flex;flex-direction:column;gap:8px}
+.tile .num{font-family:var(--display);font-stretch:125%;font-weight:800;font-size:clamp(2.2rem,5vw,3rem);line-height:1;font-variant-numeric:tabular-nums}
+.tile p{margin:0;font-size:15px}
+.tile .src{font-family:var(--mono);font-size:12px;color:var(--muted)}
+@media (max-width:760px){.tiles{grid-template-columns:1fr}}
+</style>
+<main>
+<section class="sec wrap" id="dashboard">
+  <p class="sample-tag">SAMPLE PROJECT, BUILT FOR THIS PORTFOLIO FROM PUBLIC SOURCES. NOT EMPLOYER OR CLIENT WORK.</p>
+  <h2>B2B marketing and AI, December 2026 edition</h2>
+  <p class="intro">A one-page intelligence brief on how AI is changing marketing budgets, marketing skills and the way B2B buyers research vendors. Each figure was opened at its source or, where that was not possible, read through a named second report, in December 2026. The ledger below shows how far each one can be trusted.</p>
+
+  <div class="tiles">
+    <div class="tile"><span class="num">15.3%</span><p>of marketing budgets now goes to AI initiatives. Total marketing budgets sit at 7.8% of company revenue.</p><span class="src">S2 · Gartner, May 2026</span></div>
+    <div class="tile"><span class="num">51%</span><p>of B2B software buyers start research in an AI chatbot more often than in Google.</p><span class="src">S5 · G2, March 2026</span></div>
+    <div class="tile"><span class="num">68.2%</span><p>of marketers say they understand how to use AI in marketing, up from 47% a year earlier.</p><span class="src">S3 · HubSpot, 2026</span></div>
+  </div>
+</section>
+
+<style>
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.chip{font-family:var(--mono);font-size:13px;padding:6px 12px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.count{font-family:var(--mono);font-size:12px;color:var(--muted);margin:0 0 10px}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);background:var(--card)}
+table.ledger{border-collapse:collapse;width:100%;min-width:860px;font-size:14.5px}
+.ledger th{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;text-align:left;color:var(--muted);padding:10px 12px;border-bottom:2px solid var(--ink);white-space:nowrap}
+.ledger td{vertical-align:top;padding:14px 12px;border-bottom:1px solid var(--line)}
+.ledger tr:last-child td{border-bottom:0}
+.ledger .id{font-family:var(--mono);font-weight:500;white-space:nowrap}
+.ledger .sig{max-width:46ch}
+.ledger .sig strong{font-weight:600}
+.ledger .cav{display:block;margin-top:6px;color:var(--muted);font-size:13.5px}
+.ledger .theme{display:block;margin-top:6px;font-family:var(--mono);font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.ledger .srcname{display:block}
+.ledger .date{font-family:var(--mono);font-size:12px;color:var(--muted)}
+.conf{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;white-space:nowrap}
+.dots{display:inline-flex;gap:3px}
+.dots i{width:9px;height:9px;border-radius:50%;border:1.5px solid currentColor;display:block}
+.dots i.on{background:currentColor}
+.conf.high{color:var(--good)} .conf.med{color:var(--warn)} .conf.low{color:var(--low)}
+</style>
+<section class="sec wrap" id="ledger">
+  <p class="label">Verification ledger</p>
+  <h2>Seven signals, each traced to its source</h2>
+  <p class="intro">Confidence reflects the sample, who published it and whether I could open the original. It is not a view on whether the finding is right.</p>
+  <div style="height:18px"></div>
+  <div class="chips" role="group" aria-label="Filter signals by theme">
+    <button class="chip" type="button" data-f="all" aria-pressed="true">All</button>
+    <button class="chip" type="button" data-f="Budgets" aria-pressed="false">Budgets</button>
+    <button class="chip" type="button" data-f="Capability" aria-pressed="false">Capability</button>
+    <button class="chip" type="button" data-f="Buyers" aria-pressed="false">Buyers</button>
+  </div>
+  <p class="count" id="count" aria-live="polite">Showing 7 of 7</p>
+  <div class="tablewrap" tabindex="0" aria-label="Verification ledger table">
+    <table class="ledger">
+      <thead><tr><th>ID</th><th>Signal</th><th>Source</th><th>Sample</th><th>Confidence</th></tr></thead>
+      <tbody id="rows">
+        <tr data-t="Budgets"><td class="id">S1</td>
+          <td class="sig"><strong>Marketing budgets are flat at 7.8% of company revenue</strong>, against 7.7% in 2025.<span class="theme">Budgets</span><span class="cav">Large-company, Western sample. The Gartner page could not be retrieved in full, so the figure was matched against Marketing Dive's coverage.</span></td>
+          <td><span class="srcname"><a href="https://www.gartner.com/en/newsroom/press-releases/2026-05-11-gartner-2026-cmo-spend-survey-finds-cmos-allocate-15-point-3-percent-of-marketing-budgets-to-ai-but-only-30-percent-are-ready-to-scale-ai-capabilities">Gartner 2026 CMO Spend Survey</a></span><span class="date">11 May 2026</span> · <a href="https://www.marketingdive.com/news/ai-remains-a-top-priority-for-cmos-but-spending-lags/819806/">cross-check</a></td>
+          <td>401 CMOs and marketing leaders in North America, the UK and Europe, mostly at companies above $1B revenue. Fielded Jan to Mar 2026.</td>
+          <td><span class="conf high"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i></span>High</span></td></tr>
+        <tr data-t="Budgets"><td class="id">S2</td>
+          <td class="sig"><strong>CMOs put 15.3% of marketing budgets into AI</strong>, yet only 30% say their organizations are ready to scale it. 70% call becoming an AI leader a critical 2026 goal. Organizations rated AI-ready spend 21.3% of budget on AI and hold budgets of 8.9% of revenue.<span class="theme">Budgets</span><span class="cav">Same survey as S1, same caveats. Readiness is the respondent's own judgement.</span></td>
+          <td><span class="srcname"><a href="https://www.gartner.com/en/newsroom/press-releases/2026-05-11-gartner-2026-cmo-spend-survey-finds-cmos-allocate-15-point-3-percent-of-marketing-budgets-to-ai-but-only-30-percent-are-ready-to-scale-ai-capabilities">Gartner 2026 CMO Spend Survey</a></span><span class="date">11 May 2026</span> · <a href="https://www.marketingdive.com/news/ai-remains-a-top-priority-for-cmos-but-spending-lags/819806/">cross-check</a></td>
+          <td>As S1.</td>
+          <td><span class="conf high"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i></span>High</span></td></tr>
+        <tr data-t="Capability"><td class="id">S3</td>
+          <td class="sig"><strong>68.2% of marketers say they understand how to use AI</strong> (47% in 2025). <strong>67.5% say they know how to measure its impact</strong> (48% in 2025).<span class="theme">Capability</span><span class="cav">Self-reported, and "understand" is not the same as skilled. HubSpot sells marketing software. The page gives "over 1,500" marketers but no exact count or fieldwork dates. 2025 and 2026 are separate survey waves.</span></td>
+          <td><span class="srcname"><a href="https://blog.hubspot.com/marketing/inbound-marketing-data">HubSpot 2026 State of Marketing</a></span><span class="date">Page updated 04/10/26, as shown</span></td>
+          <td>Over 1,500 global B2B and B2C marketers.</td>
+          <td><span class="conf med"><span class="dots"><i class="on"></i><i class="on"></i><i></i></span>Medium</span></td></tr>
+        <tr data-t="Capability"><td class="id">S4</td>
+          <td class="sig"><strong>Nearly nine in ten respondents report regular AI use in at least one function.</strong> Marketing and sales is the function most often linked to revenue gains from AI.<span class="theme">Capability</span><span class="cav">Self-reported. Revenue gains are what respondents report, not measured results. The page does not give the share using gen AI in marketing and sales, so none is quoted here.</span></td>
+          <td><span class="srcname"><a href="https://www.mckinsey.com/capabilities/operations/our-insights/the-state-of-ai">McKinsey, The state of AI</a></span><span class="date">25 Aug 2026</span></td>
+          <td>1,719 participants from 97 nations. Fielded 4 May to 8 June 2026.</td>
+          <td><span class="conf high"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i></span>High</span></td></tr>
+        <tr data-t="Buyers"><td class="id">S5</td>
+          <td class="sig"><strong>51% of buyers start software research in an AI chatbot more often than in Google.</strong> 71% rely on chatbots somewhere in the research. 93% say chatbots have fundamentally changed how they research.<span class="theme">Buyers</span><span class="cav">Software purchases only, so it may not hold for other categories. The report states that AI is not replacing the buying process.</span></td>
+          <td><span class="srcname"><a href="https://learn.g2.com/g2-2026-ai-search-insight-report">G2 2026 AI Search Insight Report</a></span><span class="date">Fielded Mar 2026</span></td>
+          <td>1,076 B2B decision makers across North America, EMEA and APAC.</td>
+          <td><span class="conf med"><span class="dots"><i class="on"></i><i class="on"></i><i></i></span>Medium</span></td></tr>
+        <tr data-t="Buyers"><td class="id">S6</td>
+          <td class="sig"><strong>66% regularly use AI to research vendors and solutions</strong>, and another 29% do so occasionally. 69% use AI tools daily.<span class="theme">Buyers</span><span class="cav">US only. The page gives 84% in one place and 83% in another for AI use at work, so only the figures above are used. The base for the 66% looks like the 519 respondents who use AI at work; confirm before quoting it as a share of all buyers.</span></td>
+          <td><span class="srcname"><a href="https://www.semrush.com/blog/how-ai-shapes-b2b-buying/">Semrush, How AI shapes B2B buying</a></span><span class="date">8 Jul 2026</span></td>
+          <td>643 US B2B professionals surveyed Mar to Apr 2026. 622 valid responses, 519 of them AI users.</td>
+          <td><span class="conf med"><span class="dots"><i class="on"></i><i class="on"></i><i></i></span>Medium</span></td></tr>
+        <tr data-t="Buyers"><td class="id">S7</td>
+          <td class="sig"><strong>90% of buyers research before their first contact with a vendor.</strong><span class="theme">Buyers</span><span class="cav">Read through Digital Commerce 360's coverage. The original Responsive report was not opened.</span></td>
+          <td><span class="srcname"><a href="https://www.digitalcommerce360.com/2026/01/05/ai-reshapes-b2b-buying-rfps/">Digital Commerce 360 on Responsive's Inside the Buyer's Mind</a></span><span class="date">5 Jan 2026</span></td>
+          <td>350 business buyers in strategic vendor selection, at organizations that issue at least 10 RFPs a year.</td>
+          <td><span class="conf low"><span class="dots"><i class="on"></i><i></i><i></i></span>Low</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<style>
+.two{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;margin-top:26px}
+@media (max-width:820px){.two{grid-template-columns:1fr}}
+.panel{background:var(--card);border:1px solid var(--line);padding:20px}
+.panel h3{font-size:1.15rem;margin:0 0 4px}
+.panel .note{margin:0 0 16px;color:var(--muted);font-size:14px}
+.bars{display:grid;gap:22px}
+.grp .gl{font-size:14.5px;font-weight:600;margin:0 0 8px}
+.row{display:grid;grid-template-columns:44px 1fr 56px;align-items:center;gap:10px;margin:6px 0;font-family:var(--mono);font-size:12.5px}
+.track{height:20px;background:linear-gradient(to right,transparent 49.6%,var(--line) 49.6%,var(--line) 50.4%,transparent 50.4%);border-left:1px solid var(--line);border-right:1px solid var(--line)}
+.fill{height:100%;display:block}
+.fill.y25{background:var(--muted);opacity:.55}
+.fill.y26{background:var(--accent)}
+.row b{font-weight:500;text-align:right;font-variant-numeric:tabular-nums}
+.axis{display:grid;grid-template-columns:44px 1fr 56px;gap:10px;font-family:var(--mono);font-size:11px;color:var(--muted);margin-top:4px}
+.axis span:nth-child(2){display:flex;justify-content:space-between}
+table.cmp{border-collapse:collapse;width:100%;font-size:14.5px;font-variant-numeric:tabular-nums}
+.cmp th{font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;text-align:left;color:var(--muted);padding:6px 8px 8px 0;border-bottom:2px solid var(--ink)}
+.cmp td{padding:10px 8px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.cmp td:nth-child(n+2),.cmp th:nth-child(n+2){text-align:right;white-space:nowrap}
+.cmp tr:last-child td{border-bottom:0}
+.read{margin-top:30px;border-top:4px solid var(--ink);padding-top:16px}
+.read h3{font-size:1.2rem}
+.read ol{margin:14px 0 0;padding-left:22px;display:grid;gap:12px;max-width:72ch}
+.read li::marker{font-family:var(--mono);color:var(--accent);font-weight:500}
+</style>
+<section class="sec wrap" id="read">
+  <p class="label">What the numbers show</p>
+  <h2>Two charts and a reading</h2>
+  <div class="two">
+    <div class="panel">
+      <h3>Marketers reporting AI know-how</h3>
+      <p class="note">Share of marketers, self-reported. Source S3. The 2025 and 2026 figures come from separate survey waves.</p>
+      <div class="bars" role="img" aria-label="Bar chart. Understand how to use AI: 47 percent in 2025, 68.2 percent in 2026. Know how to measure AI impact: 48 percent in 2025, 67.5 percent in 2026.">
+        <div class="grp"><p class="gl">Understand how to use AI in marketing</p>
+          <div class="row"><span>2025</span><span class="track"><span class="fill y25" style="width:47%"></span></span><b>47%</b></div>
+          <div class="row"><span>2026</span><span class="track"><span class="fill y26" style="width:68.2%"></span></span><b>68.2%</b></div></div>
+        <div class="grp"><p class="gl">Know how to measure AI impact</p>
+          <div class="row"><span>2025</span><span class="track"><span class="fill y25" style="width:48%"></span></span><b>48%</b></div>
+          <div class="row"><span>2026</span><span class="track"><span class="fill y26" style="width:67.5%"></span></span><b>67.5%</b></div></div>
+      </div>
+      <div class="axis" aria-hidden="true"><span></span><span><span>0%</span><span>50%</span><span>100%</span></span><span></span></div>
+    </div>
+    <div class="panel">
+      <h3>AI-ready versus average</h3>
+      <p class="note">Gartner 2026 CMO Spend Survey, source S2. Readiness is self-assessed.</p>
+      <table class="cmp">
+        <thead><tr><th>Measure</th><th>Average</th><th>AI-ready</th></tr></thead>
+        <tbody>
+          <tr><td>Share of marketing budget spent on AI</td><td>15.3%</td><td>21.3%</td></tr>
+          <tr><td>Marketing budget as share of revenue</td><td>7.8%</td><td>8.9%</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="read">
+    <h3>My reading, which is mine and not the sources'</h3>
+    <ol>
+      <li><strong>Flat budgets turn AI spend into a trade-off.</strong> With budgets close to flat at 7.8% of revenue and 15.3% of them going to AI, most AI spend is likely to be reallocated. Expect leaders to ask what it replaced and what it returned.</li>
+      <li><strong>Shortlists may form before a vendor is aware.</strong> Half of surveyed software buyers start in a chatbot, and 90% of buyers research before first contact. The practical test is to ask the main chatbots the questions your buyers ask, and see whether you appear in the answers. The samples differ, so read the two figures as a prompt for that test.</li>
+      <li><strong>Confidence in AI skills runs ahead of readiness.</strong> About two in three marketers say they understand AI use, while 30% of CMOs say their organizations are ready to scale it. The samples and questions differ, so this is a question to investigate and not a comparison.</li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:26px 0 0;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);padding:16px;font-size:15px}
+.steps li::before{content:"0" counter(s);display:block;font-family:var(--mono);color:var(--accent);margin-bottom:6px}
+.steps b{display:block;font-family:var(--display);font-stretch:112%;font-weight:700;margin-bottom:4px}
+@media (max-width:900px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.steps{grid-template-columns:1fr}}
+</style>
+<style>
+.mchart{width:100%;height:auto;display:block}
+.mchart .g{stroke:var(--line);stroke-width:1}
+.mchart .t{font-family:var(--mono);font-size:11px;fill:var(--muted)}
+.mchart .t.b{fill:var(--ink);font-weight:500}
+.mchart .t.e{font-size:11.5px}
+.mchart .band{fill:var(--accent);opacity:.14}
+.mchart .lo{fill:none;stroke:var(--muted);stroke-width:1.5;stroke-dasharray:5 4}
+.mchart .base{fill:none;stroke:var(--accent);stroke-width:3}
+.mchart .dot{fill:var(--paper);stroke:var(--accent);stroke-width:2.5}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;margin:10px 0 0;font-family:var(--mono);font-size:12px;color:var(--muted)}
+.key i{display:inline-block;width:22px;height:0;border-top:3px solid var(--accent);vertical-align:middle;margin-right:6px}
+.key i.d{border-top:2px dashed var(--muted)}
+.key i.s{height:12px;border:0;background:var(--accent);opacity:.2}
+table.cmp td.id,table.res td.id{font-family:var(--mono)}
+table.res{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+table.res th{font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;text-align:right;color:var(--muted);padding:6px 6px 8px 0;border-bottom:2px solid var(--ink)}
+table.res th:first-child,table.res td:first-child{text-align:left}
+table.res td{padding:7px 6px 7px 0;border-bottom:1px solid var(--line);text-align:right}
+table.res tr.sub td{font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);text-align:left;padding-top:14px;border-bottom:1px solid var(--ink)}
+table.res tr:last-child td{border-bottom:0}
+.assume{min-width:860px}
+.assume td.why{max-width:46ch;color:var(--ink)}
+.assume td:nth-child(n+3):nth-child(-n+5){white-space:nowrap;text-align:right}
+.assume th:nth-child(n+3):nth-child(-n+5){text-align:right}
+.defn{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
+@media (max-width:760px){.defn{grid-template-columns:1fr}}
+.defn p{margin:6px 0 0;font-size:15px}
+.formula{font-family:var(--mono);font-size:13.5px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);padding:12px 16px;margin:18px 0 0;max-width:72ch;overflow-x:auto}
+.limits{margin:14px 0 0;padding-left:22px;display:grid;gap:10px;max-width:72ch}
+.limits li::marker{color:var(--accent)}
+h3.sh{font-size:1.25rem;margin:38px 0 4px}
+</style>
+<style>
+.mchart{width:100%;height:auto;display:block}
+.mchart .g{stroke:var(--line);stroke-width:1}
+.mchart .t{font-family:var(--mono);font-size:11px;fill:var(--muted)}
+.mchart .t.b{fill:var(--ink);font-weight:500}
+.mchart .t.e{font-size:11.5px}
+.mchart .band{fill:var(--accent);opacity:.14}
+.mchart .lo{fill:none;stroke:var(--muted);stroke-width:1.5;stroke-dasharray:5 4}
+.mchart .base{fill:none;stroke:var(--accent);stroke-width:3}
+.mchart .dot{fill:var(--paper);stroke:var(--accent);stroke-width:2.5}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;margin:10px 0 0;font-family:var(--mono);font-size:12px;color:var(--muted)}
+.key i{display:inline-block;width:22px;height:0;border-top:3px solid var(--accent);vertical-align:middle;margin-right:6px}
+.key i.d{border-top:2px dashed var(--muted)}
+.key i.s{height:12px;border:0;background:var(--accent);opacity:.2}
+table.cmp td.id,table.res td.id{font-family:var(--mono)}
+table.res{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+table.res th{font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;text-align:right;color:var(--muted);padding:6px 6px 8px 0;border-bottom:2px solid var(--ink)}
+table.res th:first-child,table.res td:first-child{text-align:left}
+table.res td{padding:7px 6px 7px 0;border-bottom:1px solid var(--line);text-align:right}
+table.res tr.sub td{font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);text-align:left;padding-top:14px;border-bottom:1px solid var(--ink)}
+table.res tr:last-child td{border-bottom:0}
+.assume{min-width:860px}
+.assume td.why{max-width:46ch;color:var(--ink)}
+.assume td:nth-child(n+3):nth-child(-n+5){white-space:nowrap;text-align:right}
+.assume th:nth-child(n+3):nth-child(-n+5){text-align:right}
+.defn{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
+@media (max-width:760px){.defn{grid-template-columns:1fr}}
+.defn p{margin:6px 0 0;font-size:15px}
+.formula{font-family:var(--mono);font-size:13.5px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);padding:12px 16px;margin:18px 0 0;max-width:72ch;overflow-x:auto}
+.limits{margin:14px 0 0;padding-left:22px;display:grid;gap:10px;max-width:72ch}
+.limits li::marker{color:var(--accent)}
+h3.sh{font-size:1.25rem;margin:38px 0 4px}
+</style>
+<style>
+.mchart{width:100%;height:auto;display:block}
+.mchart .g{stroke:var(--line);stroke-width:1}
+.mchart .t{font-family:var(--mono);font-size:13px;fill:var(--muted)}
+.mchart .t.b{fill:var(--ink);font-weight:500}
+.mchart .t.e{font-size:13px}
+.mchart .band{fill:var(--accent);opacity:.14}
+.mchart .lo{fill:none;stroke:var(--muted);stroke-width:1.5;stroke-dasharray:5 4}
+.mchart .base{fill:none;stroke:var(--accent);stroke-width:3}
+.mchart .dot{fill:var(--paper);stroke:var(--accent);stroke-width:2.5}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;margin:10px 0 0;font-family:var(--mono);font-size:12px;color:var(--muted)}
+.key i{display:inline-block;width:22px;height:0;border-top:3px solid var(--accent);vertical-align:middle;margin-right:6px}
+.key i.d{border-top:2px dashed var(--muted)}
+.key i.s{height:12px;border:0;background:var(--accent);opacity:.2}
+table.cmp td.id,table.res td.id{font-family:var(--mono)}
+table.res{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+table.res th{font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;text-align:right;color:var(--muted);padding:6px 6px 8px 0;border-bottom:2px solid var(--ink)}
+table.res th:first-child,table.res td:first-child{text-align:left}
+table.res td{padding:7px 6px 7px 0;border-bottom:1px solid var(--line);text-align:right}
+table.res tr.sub td{font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);text-align:left;padding-top:14px;border-bottom:1px solid var(--ink)}
+table.res tr:last-child td{border-bottom:0}
+#mrows .date{margin-left:6px}
+#mrows .sig{max-width:none;width:38%}
+.assume{min-width:860px}
+.assume td.why{max-width:46ch;color:var(--ink)}
+.assume td:nth-child(n+3):nth-child(-n+5){white-space:nowrap;text-align:right}
+.assume th:nth-child(n+3):nth-child(-n+5){text-align:right}
+.defn{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
+@media (max-width:760px){.defn{grid-template-columns:1fr}}
+.defn p{margin:6px 0 0;font-size:15px}
+.formula{font-family:var(--mono);font-size:13.5px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);padding:12px 16px;margin:18px 0 0;max-width:72ch;overflow-x:auto}
+.limits{margin:14px 0 0;padding-left:22px;display:grid;gap:10px;max-width:72ch}
+.limits li::marker{color:var(--accent)}
+h3.sh{font-size:1.25rem;margin:38px 0 4px}
+</style>
+<style>
+.mchart{width:100%;height:auto;display:block}
+.mchart .g{stroke:var(--line);stroke-width:1}
+.mchart .t{font-family:var(--mono);font-size:13px;fill:var(--muted)}
+.mchart .t.b{fill:var(--ink);font-weight:500}
+.mchart .t.e{font-size:13px}
+.mchart .band{fill:var(--accent);opacity:.14}
+.mchart .lo{fill:none;stroke:var(--muted);stroke-width:1.5;stroke-dasharray:5 4}
+.mchart .base{fill:none;stroke:var(--accent);stroke-width:3}
+.mchart .dot{fill:var(--paper);stroke:var(--accent);stroke-width:2.5}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;margin:10px 0 0;font-family:var(--mono);font-size:12px;color:var(--muted)}
+.key i{display:inline-block;width:22px;height:0;border-top:3px solid var(--accent);vertical-align:middle;margin-right:6px}
+.key i.d{border-top:2px dashed var(--muted)}
+.key i.s{height:12px;border:0;background:var(--accent);opacity:.2}
+table.cmp td.id,table.res td.id{font-family:var(--mono)}
+table.res{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+table.res th{font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;text-align:right;color:var(--muted);padding:6px 6px 8px 0;border-bottom:2px solid var(--ink)}
+table.res th:first-child,table.res td:first-child{text-align:left}
+table.res td{padding:7px 6px 7px 0;border-bottom:1px solid var(--line);text-align:right}
+table.res tr.sub td{font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);text-align:left;padding-top:14px;border-bottom:1px solid var(--ink)}
+table.res tr:last-child td{border-bottom:0}
+#mrows .date{margin-left:6px}
+.cmp.sens td,.cmp.sens th{white-space:normal}
+#mrows .sig{max-width:none;width:38%}
+.assume{min-width:860px}
+.assume td.why{max-width:46ch;color:var(--ink)}
+.assume td:nth-child(n+3):nth-child(-n+5){white-space:nowrap;text-align:right}
+.assume th:nth-child(n+3):nth-child(-n+5){text-align:right}
+.defn{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
+@media (max-width:760px){.defn{grid-template-columns:1fr}}
+.defn p{margin:6px 0 0;font-size:15px}
+.formula{font-family:var(--mono);font-size:13.5px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);padding:12px 16px;margin:18px 0 0;max-width:72ch;overflow-x:auto}
+.limits{margin:14px 0 0;padding-left:22px;display:grid;gap:10px;max-width:72ch}
+.limits li::marker{color:var(--accent)}
+h3.sh{font-size:1.25rem;margin:38px 0 4px}
+</style>
+<section class="sec wrap" id="estimation">
+  <p class="sample-tag">SAMPLE PROJECT, BUILT FOR THIS PORTFOLIO FROM PUBLIC SOURCES. NOT EMPLOYER OR CLIENT WORK.</p>
+  <p class="label">Case study 2</p>
+  <h2>How big will India's electric two-wheeler market be by FY31?</h2>
+  <p class="intro">A market estimate is only useful if a reader can see what it rests on. Every assumption below sits on the page next to the number it produces, and the one that matters most is named. Prepared December 2026. Fiscal years run April to March.</p>
+  <ol class="steps">
+    <li><b>Define the market</b>What is in, what is out, which geography and which year.</li>
+    <li><b>Show the inputs</b>Each public source, its date and the assumption taken from it.</li>
+    <li><b>Estimate with a range</b>A central figure with low and high cases, not a single number.</li>
+    <li><b>State the limits</b>What would change the estimate, and what the sources do not cover.</li>
+  </ol>
+
+  <h3 class="sh">1. The market, as defined here</h3>
+  <div class="defn">
+    <div class="panel"><h3>In</h3><p>High-speed electric scooters, motorcycles and mopeds delivered to customers in India, counted at registration. Personal and delivery use are both included, because the sources do not separate them. Value is units multiplied by an indicative ex-showroom price.</p></div>
+    <div class="panel"><h3>Out</h3><p>Low-speed electric two-wheelers, electric three-wheelers and cars, exports, charging and battery swapping. Registration, insurance, accessories and software subscriptions are not in the value. Figures are in rupees, with no currency conversion.</p></div>
+  </div>
+
+  <div class="tiles">
+    <div class="tile"><span class="num">1.40M</span><p>electric two-wheelers delivered in FY26, up 21.8% and 6.5% of all two-wheelers sold.</p><span class="src">M1, M2 · FADA, via Autocar Professional</span></div>
+    <div class="tile"><span class="num">2.46M</span><p>my FY27 estimate, in a range of 2.28M to 2.56M. 1.56M were already registered by the end of November.</p><span class="src">M3 · Vahan data, plus A1</span></div>
+    <div class="tile"><span class="num">5.8M</span><p>my FY31 base case, in a range of 3.6M to 8.3M. The base case needs EV share to rise from 10.6% to 20.6%.</p><span class="src">Model · assumptions A1 to A6</span></div>
+  </div>
+
+  <h3 class="sh">2. How the number is built</h3>
+  <p class="intro">FY27 starts from what has already happened: eight months of registrations, plus four months I assume. From FY28 the market is the total two-wheeler market multiplied by the electric share, which rises by a set number of points each year.</p>
+  <div class="formula">Units = all two-wheelers x EV share<br>Value = units x blended ex-showroom price</div>
+
+  <h3 class="sh">3. Assumptions, with the reason for each</h3>
+  <p class="intro">These are mine. Sourced facts are tagged to the ledger further down. Judgement calls are labelled as such.</p>
+  <div style="height:14px"></div>
+  <div class="tablewrap" tabindex="0" aria-label="Assumptions table">
+    <table class="ledger assume">
+      <thead><tr><th>ID</th><th>Assumption</th><th>Low</th><th>Base</th><th>High</th><th>Why</th></tr></thead>
+      <tbody><tr><td class="id">A1</td><td>Registrations per month, December to March</td><td>180,000</td><td><strong>225,000</strong></td><td>250,000</td><td class="why">October and November ran at about 225,000 and 224,000 (M3). Low assumes the fuel-price push fades by a fifth. Base holds the run-rate. High adds March year-end buying (March 2026 reached 190,941, M1) and added factory capacity (M8).</td></tr><tr><td class="id">A2</td><td>Growth in all two-wheelers, FY27</td><td>5%</td><td><strong>8%</strong></td><td>11%</td><td class="why">FY26 grew 13.4%, in a year when a GST cut lowered petrol-model prices (M2). I assume FY27 cools from that record. I did not open a sourced forecast for this.</td></tr><tr><td class="id">A3</td><td>Growth in all two-wheelers a year, FY28 to FY31</td><td>3%</td><td><strong>5%</strong></td><td>7%</td><td class="why">Judgement. The petrol and electric market together should grow more slowly than in the record year.</td></tr><tr><td class="id">A4</td><td>EV share gain a year, FY28 to FY31</td><td>1.0 pt</td><td><strong>2.5 pts</strong></td><td>4.0 pts</td><td class="why">The assumption that matters most. Share rose 0.45 points in FY26 and about 4 points in FY27. The base case slows the pace because the subsidy is half its old rate (M4) and the fuel shock may fade (M5).</td></tr><tr><td class="id">A5</td><td>Average price of models other than Ather, Rs lakh</td><td>0.85</td><td><strong>0.95</strong></td><td>1.05</td><td class="why">Entry models list at Rs 0.78 to 0.91 lakh and higher variants lift the average (M6). The least reliable input.</td></tr><tr><td class="id">A6</td><td>Ather: price and share of units</td><td>Rs 1.64 lakh, 16.5%</td><td><strong>Rs 1.64 lakh, 16.5%</strong></td><td>Rs 1.64 lakh, 16.5%</td><td class="why">Same in every case (M6, M9). Together with A5 this gives a blended price of Rs 0.98, 1.06 and 1.15 lakh. Prices are held flat to FY31.</td></tr></tbody>
+    </table>
+  </div>
+
+  <h3 class="sh">4. The estimate, with a range</h3>
+  <div class="two">
+    <div class="panel">
+      <h3>Electric two-wheeler units, millions</h3>
+      <p class="note">FY26 is actual. FY27 to FY31 are my estimates. The shaded band spans the low and high cases.</p>
+      <svg viewBox="0 0 640 400" class="mchart" role="img" aria-label="Line chart of electric two-wheeler units in India, millions. FY26 actual 1.40. Base case rises to 2.46 in FY27, 3.19 in FY28, 3.98 in FY29, 4.85 in FY30, 5.80 in FY31. In FY31 the low case is 3.58 and the high case is 8.34.">
+<line x1="60" x2="506" y1="350.0" y2="350.0" class="g"/><text x="52" y="354.0" text-anchor="end" class="t">0M</text><line x1="60" x2="506" y1="276.7" y2="276.7" class="g"/><text x="52" y="280.7" text-anchor="end" class="t">2M</text><line x1="60" x2="506" y1="203.3" y2="203.3" class="g"/><text x="52" y="207.3" text-anchor="end" class="t">4M</text><line x1="60" x2="506" y1="130.0" y2="130.0" class="g"/><text x="52" y="134.0" text-anchor="end" class="t">6M</text><line x1="60" x2="506" y1="56.7" y2="56.7" class="g"/><text x="52" y="60.7" text-anchor="end" class="t">8M</text><text x="60.0" y="376" text-anchor="middle" class="t">FY26</text><text x="148.0" y="376" text-anchor="middle" class="t">FY27</text><text x="236.0" y="376" text-anchor="middle" class="t">FY28</text><text x="324.0" y="376" text-anchor="middle" class="t">FY29</text><text x="412.0" y="376" text-anchor="middle" class="t">FY30</text><text x="500.0" y="376" text-anchor="middle" class="t">FY31</text>
+<polygon points="60.0,298.6 148.0,256.2 236.0,212.4 324.0,162.8 412.0,107.0 500.0,44.3 500.0,218.9 412.0,231.7 324.0,243.9 236.0,255.5 148.0,266.5 60.0,298.6" class="band"/>
+<polyline points="60.0,298.6 148.0,266.5 236.0,255.5 324.0,243.9 412.0,231.7 500.0,218.9" class="lo"/><polyline points="60.0,298.6 148.0,256.2 236.0,212.4 324.0,162.8 412.0,107.0 500.0,44.3" class="lo"/>
+<polyline points="60.0,298.6 148.0,259.9 236.0,233.1 324.0,203.9 412.0,172.1 500.0,137.4" class="base"/><circle cx="60.0" cy="298.6" r="4" class="dot"/><circle cx="148.0" cy="259.9" r="4" class="dot"/><circle cx="236.0" cy="233.1" r="4" class="dot"/><circle cx="324.0" cy="203.9" r="4" class="dot"/><circle cx="412.0" cy="172.1" r="4" class="dot"/><circle cx="500.0" cy="137.4" r="4" class="dot"/><text x="514" y="49.3" class="t e">8.34M high</text><text x="514" y="142.4" class="t e b">5.80M base</text><text x="514" y="223.9" class="t e">3.58M low</text><text x="60.0" y="322.6" text-anchor="start" class="t b">1.40M actual</text>
+</svg>
+      <div class="key" aria-hidden="true"><span><i></i>Base case</span><span><i class="d"></i>Low and high cases</span><span><i class="s"></i>Range</span></div>
+    </div>
+    <div class="panel">
+      <h3>Cases side by side</h3>
+      <p class="note">Value is indicative and rests on the weakest input, price (A5, A6).</p>
+      <table class="res"><thead><tr><th></th><th>Low</th><th>Base</th><th>High</th></tr></thead><tbody><tr class="sub"><td colspan="4">Units, millions</td></tr><tr><td>FY26</td><td>1.40</td><td>1.40</td><td>1.40</td></tr><tr><td>FY27</td><td>2.28</td><td>2.46</td><td>2.56</td></tr><tr><td>FY28</td><td>2.58</td><td>3.19</td><td>3.75</td></tr><tr><td>FY29</td><td>2.89</td><td>3.98</td><td>5.11</td></tr><tr><td>FY30</td><td>3.23</td><td>4.85</td><td>6.63</td></tr><tr><td>FY31</td><td>3.58</td><td>5.80</td><td>8.34</td></tr><tr class="sub"><td colspan="4">EV share of all two-wheelers</td></tr><tr><td>FY27</td><td>10.1%</td><td>10.6%</td><td>10.8%</td></tr><tr><td>FY31</td><td>14.1%</td><td>20.6%</td><td>26.8%</td></tr><tr class="sub"><td colspan="4">Value at ex-showroom prices, &#8377; thousand crore</td></tr><tr><td>FY26</td><td>13.7</td><td>14.9</td><td>16.1</td></tr><tr><td>FY27</td><td>22.3</td><td>26.1</td><td>29.3</td></tr><tr><td>FY31</td><td>35.1</td><td>61.7</td><td>95.7</td></tr><tr><td>Units CAGR, FY26 to FY31</td><td>21%</td><td>33%</td><td>43%</td></tr></tbody></table>
+    </div>
+  </div>
+
+  <h3 class="sh">5. What moves the answer</h3>
+  <p class="intro">Each row changes one assumption and holds the rest at base. The effect is on FY31 units.</p>
+  <div class="panel" style="margin-top:16px;max-width:760px">
+    <table class="cmp sens"><thead><tr><th>Change</th><th>Effect on FY31</th></tr></thead><tbody><tr><td>EV share gain a year moves by 1 point (A4)</td><td>19% lower or higher</td></tr>
+<tr><td>All-two-wheeler growth moves by 2 points a year (A3)</td><td>About 7% lower or higher</td></tr>
+<tr><td>December to March runs at 180,000 or 250,000 a month (A1)</td><td>4% lower or 2% higher</td></tr>
+<tr><td>Prices move by 10% (A5, A6)</td><td>Value moves by 10%. Units do not move.</td></tr></tbody></table>
+  </div>
+
+  <div class="read">
+    <h3>My reading, which is mine and not the sources'</h3>
+    <ol>
+      <li><strong>The pace of EV share gain decides the answer.</strong> One point a year more or less moves FY31 by about a fifth, which is more than any other input. A brief that tracks this market should follow monthly EV share, not only unit counts.</li>
+      <li><strong>Point forecasts age quickly here.</strong> A rating agency's early-2026 forecast of 16 to 18% growth for FY27 is far below what has since been registered (M7). I anchored FY27 on actuals and gave a range for the rest, so the next month of data can be dropped in without redoing the logic.</li>
+      <li><strong>The winners are changing.</strong> Ola Electric's share fell from 17% to 8% in a year while TVS, Bajaj and Ather gained (M9). A segment view by maker would be the first thing to add.</li>
+      <li><strong>Prices are the weak point.</strong> Ather's average price rose by Rs 14,000 in two quarters (M6) while the subsidy halved, so I held prices flat and did not assume cost-led falls. That choice is a judgement and the ledger rates the input Low.</li>
+    </ol>
+  </div>
+
+  <h3 class="sh">6. Limits</h3>
+  <ul class="limits">
+    <li>The subsidy is fund-limited. If its allocation runs out before March 2028, the Rs 5,000 saving can disappear, and that would hit the entry models first (M4).</li>
+    <li>Fuel prices drove part of the 2026 surge (M5). If they fall back, the low case is closer to the truth than the base.</li>
+    <li>The sources do not separate private buyers from delivery fleets, and I did not split the estimate by state or by city size.</li>
+    <li>Counts differ between publishers by a few percent (M3). The estimate should be read to two significant figures, not to the unit.</li>
+    <li>Most inputs were read from publisher excerpts, and the ledger says which. Original filings and notifications were not opened.</li>
+  </ul>
+
+  <h3 class="sh">7. Source ledger</h3>
+  <p class="intro">Confidence reflects who published the figure, whether sources agree and whether I could open the original. It is not a view on whether the finding is right.</p>
+  <div style="height:18px"></div>
+  <div class="tablewrap" tabindex="0" aria-label="Estimation source ledger table">
+    <table class="ledger">
+      <thead><tr><th>ID</th><th>Input</th><th>Source</th><th>Used for</th><th>Confidence</th></tr></thead>
+      <tbody id="mrows"><tr><td class="id">M1</td><td class="sig"><strong>FY26 retail electric two-wheelers: 1,401,818</strong>, up 21.8% from 1,150,790. Share of all two-wheelers 6.54%, up from 6.09%. March 2026 alone reached 190,941.<span class="cav">Three outlets agree within 0.02%. One later article gives 1.46 million and was not used. Read from publisher excerpts.</span></td><td><a href="https://www.autocarpro.in/news/indias-e2w-market-surges-2181-crosses-14-lakh-units-in-fy2026-132010">FADA data, via Autocar Professional</a><span class="date">22 May 2026</span> · <a href="https://www.autocarpro.in/news/india-e2w-registrations-rise-22-to-14-million-units-in-fy26-penetration-at-65-131923">Autocar Professional, 1 Apr 2026</a> · cross-check: Vahan, <a href="https://www.business-standard.com/industry/auto/ev-sales-surge-in-fy26-on-strong-q4-push-vahan-data-126040101172_1.html">Business Standard</a></td><td>FY26 base year.</td><td><span class="conf high"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i></span>High</span></td></tr><tr><td class="id">M2</td><td class="sig"><strong>All two-wheelers sold in FY26: 21.41 million</strong>, up 13.4% (FY25: 18.89 million). A GST cut in September 2025 narrowed the price gap between petrol and electric models.<span class="cav">Petrol and electric together. The GST effect is the publisher's reading. Excerpt only.</span></td><td><a href="https://www.autocarpro.in/analysis/a-come-back-year-for-two-wheelers-132087">Autocar Professional</a><span class="date">13 Apr 2026</span></td><td>Total market, and the share calculation.</td><td><span class="conf high"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i></span>High</span></td></tr><tr><td class="id">M3</td><td class="sig"><strong>Registrations April to November FY27: 1,557,719.</strong> That is 1,108,606 for April to September, 225,557 in October and 223,556 in November.<span class="cav">Outlets differ by up to 5% for the same month (October ran from 215,000 to 225,600). One outlet's H1 FY26 base is 582,027 and another's is 639,762, so year-on-year percentages do not compare across sources. I used levels from one series.</span></td><td><a href="https://www.autocarpro.in/news/electric-two-wheeler-registrations-cross-1-million-in-h1-fy27-as-september-volumes-surge-85-percent-135022">Vahan via Nuvama, Autocar Professional</a><span class="date">Oct 2026</span> · <a href="https://yourstory.com/2026/12/ola-electric-slips-out-of-top-5-in-ev-sales-in-november">YourStory</a><span class="date">Dec 2026</span></td><td>FY27 actuals to date.</td><td><span class="conf med"><span class="dots"><i class="on"></i><i class="on"></i><i></i></span>Medium</span></td></tr><tr><td class="id">M4</td><td class="sig"><strong>The central subsidy for electric two-wheelers is Rs 2,500 per kWh, capped at Rs 5,000 per vehicle</strong>, half the FY25 rate. It now runs to 31 March 2028, is fund-limited and covers vehicles with an ex-factory price up to Rs 1.5 lakh.<span class="cav">The subsidy lapsed on 31 July and was restored in August, so early-August articles saying it had ended are out of date. Notification date not stated. The government notification was not opened.</span></td><td><a href="https://www.autocarindia.com/industry/pm-e-drive-subsidy-for-electric-two-wheelers-extended-to-march-2028-440459">Autocar India</a><span class="date">12 Aug 2026</span></td><td>Reason the share gain slows in the base case.</td><td><span class="conf med"><span class="dots"><i class="on"></i><i class="on"></i><i></i></span>Medium</span></td></tr><tr><td class="id">M5</td><td class="sig"><strong>Petrol rose from Rs 104.21 to Rs 111.21 a litre in Mumbai</strong> after four hikes from 15 May 2026. Electric two-wheeler sales rose 63% year on year in May.<span class="cav">The link between price and sales is the publisher's inference. Excerpt only.</span></td><td><a href="https://www.autocarpro.in/analysis-sales/petrol-price-hikes-accelerate-e-2w-sales-for-tvs-bajaj-ather-hero-vida-ola-and-gem-in-may-132889">Autocar Professional</a><span class="date">2 Jun 2026</span></td><td>Driver behind the low and base Dec to Mar run-rates.</td><td><span class="conf med"><span class="dots"><i class="on"></i><i class="on"></i><i></i></span>Medium</span></td></tr><tr><td class="id">M6</td><td class="sig"><strong>Price anchors.</strong> Hero Vida VX2Go from Rs 77,590. Bajaj Chetak C2501 at Rs 91,399. TVS Orbiter V1 at Rs 84,500 in Delhi, with subsidy. Ather's weighted average ex-showroom price was about Rs 1.64 lakh in Q2 FY27, up Rs 14,000 from Q4 FY26.<span class="cav">List prices are not sales-weighted, so the blended price is my assumption and not an observed average. The Ather figure comes from a secondary summary and the company deck was not opened.</span></td><td><a href="https://ackodrive.com/news/electric-two-wheeler-retail-sales-rise-2-3-in-india-amid-shift-in-buyer-behaviour-fada/">Acko Drive</a> · <a href="https://www.autocarindia.com/bike-news/tvs-motor-leads-electric-two-wheeler-sales-in-february-439120">Autocar India</a> · Ather Q2 FY27 earnings call, 27 Oct 2026, via a secondary summary</td><td>Blended price in the value estimate.</td><td><span class="conf low"><span class="dots"><i class="on"></i><i></i><i></i></span>Low</span></td></tr><tr><td class="id">M7</td><td class="sig"><strong>A forecast made in early 2026 expected electric two-wheeler volumes to grow 16 to 18% in FY27</strong>, after 12 to 13% in FY26. FY26 came in at 21.8%, and April to September FY27 alone is up 73% on one series.<span class="cav">Made before the fuel-price rise. Excerpt only.</span></td><td><a href="https://www.business-standard.com/industry/auto/rare-earth-relief-revive-ev-two-wheeler-growth-126020401598_1.html">Crisil Ratings, via Business Standard</a><span class="date">Early 2026</span></td><td>A caution on point forecasts. Not an input.</td><td><span class="conf med"><span class="dots"><i class="on"></i><i class="on"></i><i></i></span>Medium</span></td></tr><tr><td class="id">M8</td><td class="sig"><strong>Supply is limiting sales.</strong> Ather estimates about 20,000 retail sales a month are missed for lack of supply. TVS plans to lift output from 60,000 to 65,000 a month to about 80,000.<span class="cav">Company statements about its own demand. Excerpts only.</span></td><td><a href="https://inc42.com/buzz/e2w-registrations-rise-2-9-mom-to-2-15-lakh-in-october-tvs-hero-gain-market-share/">Inc42</a> · <a href="https://www.autocarpro.in/news/diwali-comes-early-for-electric-2ws-october-sales-cross-223000-tvs-delivers-record-60429-units-135631">Autocar Professional</a><span class="date">Oct to Nov 2026</span></td><td>Support for the high-case run-rate.</td><td><span class="conf med"><span class="dots"><i class="on"></i><i class="on"></i><i></i></span>Medium</span></td></tr><tr><td class="id">M9</td><td class="sig"><strong>Share is moving to established makers.</strong> Ola Electric delivered 85,645 units in H1 FY27, down 23%, and holds 8% of the market against 17% a year earlier. TVS holds about 26% and Ather about 16%.<span class="cav">Retail counts as the publishers compile them. Excerpts only.</span></td><td><a href="https://www.autocarpro.in/analysis/record-207850-e-2w-sales-in-september-power-h1-fy027s-112-million-units-135143">Autocar Professional</a> · <a href="https://www.autocarindia.com/industry/ev-two-wheeler-sales-crosses-11-lakh-units-in-fy2027-440987">Autocar India</a><span class="date">Oct 2026</span></td><td>Ather's share, used in the blended price.</td><td><span class="conf med"><span class="dots"><i class="on"></i><i class="on"></i><i></i></span>Medium</span></td></tr></tbody>
+    </table>
+  </div>
+</section>
+
+
+
+
+
+<style>
+.how{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:24px 0 0}
+@media (max-width:760px){.how{grid-template-columns:1fr}}
+.how div{background:var(--card);border:1px solid var(--line);padding:18px}
+.how h3{font-size:1.05rem;margin-bottom:6px}
+.how p{margin:0;font-size:15px}
+</style>
+<section class="sec wrap" id="method">
+  <p class="label">How I work</p>
+  <h2>Four habits behind every brief</h2>
+  <div class="how">
+    <div><h3>Open the source</h3><p>Figures come from the source page or report, not from an AI summary or a second-hand post. When I cannot open the original, the ledger says so.</p></div>
+    <div><h3>State the sample</h3><p>Every figure carries who was asked, how many, where and when, because a number without its base misleads.</p></div>
+    <div><h3>Rate the confidence</h3><p>Sources differ in quality. I mark each as high, medium or low and say why, so a reader knows what to lean on.</p></div>
+    <div><h3>Use AI for the first pass</h3><p>I use AI tools to screen and summarize sources quickly. A person checks each claim against its original source before it ships, and the written interpretation is labelled as mine.</p></div>
+  </div>
+</section>
+
+<style>
+.contact{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:baseline;margin-top:18px}
+.contact a,.contact span{font-size:17px}
+footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);font-size:13.5px}
+</style>
+<section class="sec wrap" id="contact">
+  <p class="label">Contact</p>
+  <h2>Let's compare notes</h2>
+  <p class="intro">If you are building marketing intelligence, marketing operations or customer marketing in a B2B business, I would like to hear from you.</p>
+  <div class="contact">
+    <a href="https://www.linkedin.com/in/christinagaikwad/">LinkedIn profile</a>
+    <span class="mono">cgaikwad.work@gmail.com</span>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">Sources checked in December 2026. Both samples use public information only and are not employer or client work. Interpretation is the author's own.</div>
+</footer>
+
+<script>
+(function(){
+  var chips=document.querySelectorAll('.chip');
+  var rows=document.querySelectorAll('#rows tr');
+  var count=document.getElementById('count');
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      var f=c.getAttribute('data-f'),n=0;
+      chips.forEach(function(x){x.setAttribute('aria-pressed',x===c?'true':'false');});
+      rows.forEach(function(r){
+        var show=f==='all'||r.getAttribute('data-t')===f;
+        r.hidden=!show; if(show)n++;
+      });
+      count.textContent='Showing '+n+' of '+rows.length;
+    });
+  });
+})();
+</script>
+</body>
+</html>
